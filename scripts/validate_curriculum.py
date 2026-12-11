@@ -21,7 +21,7 @@ def without_fenced_code(text):
     fence_size = 0
 
     for line in text.splitlines():
-        match = re.match(r"^\s* (`{3,}|~{3,})", line)
+        match = re.match(r"^\s*(`{3,}|~{3,})", line)
         if match:
             token = match.group(1)
             if fence_char is None:
