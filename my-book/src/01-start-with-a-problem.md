@@ -4,42 +4,77 @@
 
 ## Learning objectives
 
+By the end of this lesson, you can:
+
 - Describe a small problem in one or two sentences.
-- Ask an LLM for a solution without needing programming vocabulary.
-- Judge the answer against the problem you wanted to solve.
+- Ask an LLM to help explore a solution without needing programming vocabulary.
+- Identify what the LLM assumed and decide whether its proposal solves the problem.
+- Describe one accessibility need that should shape the solution.
 
 ## Core idea
 
-Vibe coding means describing what you want in everyday language and asking an AI tool to help create it. The result is a proposal, not proof that the solution works.
+Vibe coding starts with an idea expressed in everyday language. You describe a problem, ask an LLM for help, and use its response to explore what a solution might do. That is a useful entry point to programming, but it is not the same as understanding, building, or testing a program.
 
-## Demonstration
+A good first step is to choose a problem small enough to explain and test. The goal is not to ask the AI to build the biggest app. The goal is to make one useful task easier.
 
-Suppose you forget which school assignments are due next. Ask the LLM to suggest a simple text-based assignment tracker. It should explain what a student can enter, what the program will show, and what happens when information is missing. Do not ask for code yet.
+> [!NOTE]
+> Keep the problem real, but keep the example data fictional. You can describe a general difficulty without sharing your name, school, schedule, grades, disability information, or any other private detail.
+
+## Demonstration: Turn a problem into a first idea
+
+Imagine a student wants to keep track of books they plan to read. A first problem statement could be:
+
+> I need a simple way to record books I want to read and see which ones I have finished.
+
+This statement does not prescribe an app, a programming language, or a particular design. It describes the need. The LLM can help identify possible steps:
+
+1. Add a book title.
+2. View the list of saved titles.
+3. Mark a title as finished.
+4. Review the list again.
+
+Before asking for code, check whether those steps solve the actual problem. For example, should a student be able to remove a title? Should the first version save the list after the program closes? These are design questions, not coding questions yet.
 
 ## Work with an LLM
 
-Use an approved tool and fictional or non-sensitive information. The prompt below is a starting point; revise it to match your own requirements.
+Use a school-approved tool. Ask for a plan, not code.
 
-> I am a student. I sometimes forget which assignments are due. Suggest a simple solution that lets me record an assignment name and due date, then review what is coming up. Explain the steps in everyday language. Do not write code yet. Ask me questions about anything important that is unclear. Keep the design usable with a keyboard, a screen reader, and screen magnification.
+> I want a simple way to keep track of books I plan to read. Suggest a small solution. First restate the problem in your own words. Then describe the tasks a user should be able to complete. Ask me questions about anything unclear. Do not write code yet. Keep the design usable by keyboard, with a screen reader, and with screen magnification. Use only fictional example information.
 
-After the response, ask: What did the model assume? What can I verify? What should I change? Do not paste confidential information, credentials, API keys, or another person's data into an AI tool.
+When the model responds, identify one useful suggestion, one assumption, and one unanswered question. Ask it to revise the plan when needed. You decide which suggestions to accept.
 
 ## Independent practice
 
-Choose a small, real-life problem that does not involve private information, such as keeping track of books to read or planning practice sessions. Ask an LLM for a solution. Write down the problem, the proposed steps, one thing the answer missed, and one change you requested.
+Choose one small problem that does not require personal or sensitive information. Examples include tracking books, planning practice sessions, keeping a list of household tasks, or organizing a collection of items.
+
+Write a problem statement using this pattern:
+
+- **I want to:** describe the task.
+- **Because:** explain why the task matters.
+- **A useful result would let me:** describe what the user needs to do.
+
+Ask an LLM for a plain-language solution. Record the original problem, the suggested steps, one idea you accepted, one idea you rejected, and one question that remains.
 
 ## Access-tech review
 
-Test the AI conversation itself: reach the prompt, send it, locate the answer, and return to the prompt without a mouse. With a screen reader, check that the prompt field and response controls have understandable names and that the answer can be read in order. With magnification, check that the prompt, send control, and response remain visible at your usual zoom.
+Test the AI conversation as a complete task.
 
-For this lesson, record the device, operating system, browser or editor, screen reader or magnifier, and relevant settings used. Mark a check as **not tested** when you did not run it; do not report an assumption as a pass.
+- **Keyboard:** move to the prompt field, enter text, submit, find response actions, and return to the prompt without using a mouse. Check that focus remains visible.
+- **Screen reader or braille:** identify the prompt field and its label, submit control, response, and any response actions. Confirm that you can locate and reread the answer in a logical order.
+- **Magnification:** use your regular zoom or magnification settings. Check whether the prompt, send control, and response remain visible and whether the interface keeps the current focus in view.
 
-## Knowledge check
+Remember that the AI website is separate from this course book. A program that generates text is not necessarily an accessible chat interface.
 
-1. What is one idea from this lesson that you can explain in your own words?
-2. What did you ask the LLM to do, and what did you decide for yourself?
-3. What evidence shows that the result worked—or what still needs testing?
+## Save as evidence
+
+Save your problem statement, the prompt you used, a short summary of the response, and your decisions about what to accept or change. Do not include private account details or confidential conversation history.
+
+## Check your understanding
+
+1. What is the difference between describing a problem and asking for code?
+2. Name one assumption the LLM made about your proposed solution.
+3. What did you decide yourself rather than letting the LLM decide?
 
 ## Reflection
 
-What is one thing you understand better now, and what is one next step you can complete without asking the LLM to do all the work?
+What is one small problem you could solve with a program? What is the smallest useful first version?

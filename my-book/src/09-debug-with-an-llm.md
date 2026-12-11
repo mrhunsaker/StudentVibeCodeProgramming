@@ -4,42 +4,66 @@
 
 ## Learning objectives
 
-- Capture the exact error message and relevant code.
-- Ask for a likely cause and a minimal fix.
-- Run the same test again to confirm the repair.
+- Capture an exact error message and the smallest relevant code section.
+- Ask an LLM to explain a likely cause without rewriting the entire program.
+- Make one change at a time.
+- Rerun the original test to confirm whether the fix worked.
 
 ## Core idea
 
-Debugging is finding and correcting the cause of a problem. Error messages provide clues. The LLM can help interpret them, but you should understand and verify the proposed fix.
+Debugging is the process of finding and correcting the cause of a problem. An error message is evidence. It may identify the type of problem and where it occurred, but it does not always explain the full cause.
 
-## Demonstration
+An LLM can help interpret an error and suggest a fix. You should still compare the suggestion with the code, understand the change, and run the test yourself.
 
-A `NameError` may occur when code refers to a variable name that has not been defined. Compare the spelling of the variable in the assignment and the line that uses it. Change one thing at a time, then rerun the test.
+## Demonstration: A misspelled variable
+
+The following example contains a mistake:
+
+```python
+assignment_name = "Read chapter"
+print(assingment_name)
+```
+
+The variable is created as `assignment_name`, but the print statement uses `assingment_name`. The names do not match. Python treats them as different names.
+
+Fix the spelling in one place, save the file, and rerun the same program. The goal is to understand why the error happened—not just to make the message disappear.
+
+> [!CAUTION]
+> Do not paste passwords, API keys, access tokens, private student records, or confidential source code into an AI chat. Share only the smallest non-sensitive code sample and the error text needed to explain the problem.
 
 ## Work with an LLM
 
-Use an approved tool and fictional or non-sensitive information. The prompt below is a starting point; revise it to match your own requirements.
+> I expected [expected behavior], but I got [actual behavior]. Here is the exact error message and the smallest relevant code section: [paste]. Explain the error in plain language. Identify the most likely cause, suggest the smallest change, and explain how I can test whether the change fixed it. Do not rewrite the whole program or change unrelated code.
 
-> I expected [expected behavior], but I got [actual behavior]. Here is the exact error message and the smallest relevant code section: [paste]. Explain the error in plain language. Identify the most likely cause, suggest the smallest change, and explain how I can test whether the change fixed it. Do not rewrite the whole program.
+Before accepting the suggestion, ask:
 
-After the response, ask: What did the model assume? What can I verify? What should I change? Do not paste confidential information, credentials, API keys, or another person's data into an AI tool.
+- Which line or name is involved?
+- Why does the proposed change address the error?
+- Could the change affect other behavior?
+- Which test should I rerun?
 
 ## Independent practice
 
-Use a teacher-provided, intentionally flawed short program. Predict its behavior, run it, capture the error, ask the LLM for help, decide whether the suggestion makes sense, and rerun the original test. Keep a short before-and-after note.
+Use a teacher-provided program with one intentional error. Predict what it should do, run it, capture the error, ask the LLM for help, and decide whether the explanation matches what you see. Make one correction and rerun the original test.
+
+Keep a before-and-after note that explains the mistake and the fix in your own words.
 
 ## Access-tech review
 
-Reach the error output, move to the relevant line, edit, save, and rerun without a mouse. Preserve the full error text and line reference for the screen reader. At high zoom, keep the error and relevant code visible where practical and do not hide save/run controls.
+- **Keyboard:** locate the error, return to the referenced code line, edit, save, and rerun without a mouse.
+- **Screen reader or braille:** preserve the complete error message and line reference. Ask for a plain-language explanation that does not remove the original technical detail.
+- **Magnification:** keep the error and relevant code in a navigable view. Confirm that zoom does not hide the save or run controls or make the current line impossible to track.
 
-For this lesson, record the device, operating system, browser or editor, screen reader or magnifier, and relevant settings used. Mark a check as **not tested** when you did not run it; do not report an assumption as a pass.
+## Save as evidence
 
-## Knowledge check
+Save the original code, corrected code, exact error message, test result before the fix, and test result after the fix. Do not include secrets or unrelated personal information.
 
-1. What is one idea from this lesson that you can explain in your own words?
-2. What did you ask the LLM to do, and what did you decide for yourself?
-3. What evidence shows that the result worked—or what still needs testing?
+## Check your understanding
+
+1. Why should you capture the exact error message?
+2. Why is it better to change one thing at a time?
+3. How do you know whether the fix worked?
 
 ## Reflection
 
-What is one thing you understand better now, and what is one next step you can complete without asking the LLM to do all the work?
+What would you do if the LLM suggested a change that you could not explain?

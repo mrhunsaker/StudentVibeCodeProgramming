@@ -4,48 +4,70 @@
 
 ## Learning objectives
 
-- Describe the difference between an idea, an algorithm, and a program.
-- Run a simple Python program in an approved accessible environment.
-- Ask for an explanation of code in manageable sections.
+- Describe the difference between a problem, an algorithm, and a program.
+- Recognize a simple Python instruction.
+- Run a small program in an approved environment.
+- Explain code instead of copying it without review.
 
 ## Core idea
 
-A program is a set of instructions a computer can run. Start with a tiny program whose behavior is easy to describe and test. Ask the LLM to explain each line before adding complexity.
+A problem is something you want to solve. An algorithm is a clear sequence of steps for solving it. A program is an algorithm written in a language and form a computer can execute.
 
-## Demonstration
+You do not have to understand an entire programming language before writing a useful first program. Begin with one instruction, run it, observe the result, and make one change.
 
-A first Python program can display a message. The `print` function writes text to the output area.
+## Demonstration: Display a message
 
-**Example code**
+The Python function `print` displays text in the program's output.
 
 ```python
 print("Hello, programming!")
 ```
 
+The instruction has three important parts:
+
+- `print` is the function name.
+- The text inside quotation marks is the value to display.
+- Parentheses contain the information passed to the function.
+
+Change the message and run the program again. You changed the text, but the program still performs the same action: it displays a message.
+
+> [!IMPORTANT]
+> Use a programming environment that has been checked with the student's actual keyboard, screen reader or braille display, and magnification setup. An editor that looks simple to a sighted teacher may still have inaccessible menus, dialogs, output panes, or run controls.
+
 ## Work with an LLM
 
-Use an approved tool and fictional or non-sensitive information. The prompt below is a starting point; revise it to match your own requirements.
+> Create the smallest possible Python program that prints `Hello, programming!`. Show the complete code in a plain code block. Explain every line and important punctuation mark. Give steps to save and run it in [the approved environment]. Do not assume I can use a mouse. Explain how to find the output with a screen reader and how to keep the output visible with magnification. Do not claim you have run the code.
 
-> Create the smallest possible Python program that prints `Hello, programming!`. Show the complete code in a plain code block, explain each line, and give keyboard-only steps to save and run it in the Python environment my teacher approved. Do not assume that I can use a mouse. Include a screen-reader-friendly way to find the output.
-
-After the response, ask: What did the model assume? What can I verify? What should I change? Do not paste confidential information, credentials, API keys, or another person's data into an AI tool.
+Ask the LLM to explain anything you cannot describe in your own words. If the explanation is too long, ask it to explain one line at a time.
 
 ## Independent practice
 
-Run the example. Change the message to something of your own. Run it again. Explain what changed and what stayed the same. Save your work in a clearly named file.
+1. Open the approved programming environment.
+2. Create a new file and enter the example.
+3. Save it with a descriptive name such as `first_program.py`.
+4. Run the program.
+5. Find and read the output.
+6. Change the message and run the program again.
+7. Explain which part changed and which part stayed the same.
+
+If the environment prevents you from completing a step, record exactly where you became blocked and ask for an equivalent accessible workflow. Do not assume the difficulty is your fault.
 
 ## Access-tech review
 
-Confirm that the editor, save command, run command, and output area are reachable without a mouse. Check that code punctuation and output are readable by the screen reader. Enlarge the editor and output; verify that text and focus are not clipped. If the environment blocks any of these tasks, request an equivalent accessible setup.
+- **Keyboard:** create, save, run, edit, and rerun the file without a mouse. Check that focus remains visible and no required action is pointer-only.
+- **Screen reader or braille:** navigate the editor, read the code, locate the output, and return to the code. Check whether punctuation and line breaks are understandable.
+- **Magnification:** enlarge the editor and output. Verify that the current line, run control, and output do not become clipped or hidden.
 
-For this lesson, record the device, operating system, browser or editor, screen reader or magnifier, and relevant settings used. Mark a check as **not tested** when you did not run it; do not report an assumption as a pass.
+## Save as evidence
 
-## Knowledge check
+Keep the source file, the program output, and a short explanation of what the program does. Record the editor/runtime and access technology used.
 
-1. What is one idea from this lesson that you can explain in your own words?
-2. What did you ask the LLM to do, and what did you decide for yourself?
-3. What evidence shows that the result worked—or what still needs testing?
+## Check your understanding
+
+1. What is the difference between an algorithm and a program?
+2. What does `print` do?
+3. What changed when you edited the message?
 
 ## Reflection
 
-What is one thing you understand better now, and what is one next step you can complete without asking the LLM to do all the work?
+What is the smallest useful program you could write for the problem you described in Lesson 1?

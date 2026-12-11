@@ -7,46 +7,72 @@
 - Identify input, processing, and output.
 - Use a variable to store a value.
 - Distinguish text from numeric values.
+- Describe why programs should validate user input.
 
 ## Core idea
 
-Programs receive information, keep it in variables, and produce a result. A variable is a named place for a value. Data types describe what kind of value is stored, such as text or a number.
+Many programs follow a simple pattern:
 
-## Demonstration
+1. Receive information from a user or another source.
+2. Store or process that information.
+3. Produce a result.
 
-The example stores a student's chosen activity and displays a message. The variable name `activity` helps a reader understand the value.
+A variable is a named place to store a value while a program runs. A descriptive variable name helps you and other programmers understand the code.
 
-**Example code**
+## Demonstration: Ask for information
 
 ```python
 activity = input("What would you like to practice? ")
 print("You chose: " + activity)
 ```
 
+The `input` function displays a prompt and waits for the user to enter text. The result is stored in the variable named `activity`. The `print` function displays a sentence that includes the value.
+
+An important Python detail: `input` returns text, even when the user types digits. To perform arithmetic, you must convert numeric text to a number and handle invalid input.
+
+```python
+minutes_text = input("How many minutes will you practice? ")
+
+try:
+    minutes = int(minutes_text)
+    print("Your practice goal is", minutes, "minutes.")
+except ValueError:
+    print("Please enter a whole number, such as 15.")
+```
+
+The second example uses `int` to convert text to a whole number. The `try` and `except` statements prevent the program from stopping with an error when the user enters something that is not a whole number.
+
+> [!NOTE]
+> A program should not assume that every user enters perfect information. A clear prompt and a helpful error message make the next step understandable instead of leaving the user guessing.
+
 ## Work with an LLM
 
-Use an approved tool and fictional or non-sensitive information. The prompt below is a starting point; revise it to match your own requirements.
+> Explain this Python program line by line: [paste code]. Define input, output, variable, string, integer, and validation in student-friendly language. Explain what happens when the user enters letters instead of a number. Suggest one safe change and give me tests for both valid and invalid input. Explain how a screen reader user can locate the prompts, messages, and output.
 
-> Explain this Python program line by line: [paste the example]. Define input, output, variable, and string in student-friendly language. Suggest one safe change. Explain how a screen reader user can locate and read the output.
-
-After the response, ask: What did the model assume? What can I verify? What should I change? Do not paste confidential information, credentials, API keys, or another person's data into an AI tool.
+Ask the model to distinguish text from numbers using examples you can verify.
 
 ## Independent practice
 
-Make a program that asks for a non-sensitive favorite subject or hobby and prints a sentence using the answer. Ask the LLM to explain why the input is text. Do not enter real names, passwords, addresses, grades, or other personal data.
+Create a small program that asks for a non-sensitive favorite subject or hobby and prints a sentence using the answer. Then create a second version that asks for a number, converts it, and handles invalid input.
+
+Do not ask the program to collect real names, passwords, addresses, grades, health information, or other private data. Keep the exercise data fictional.
 
 ## Access-tech review
 
-Complete the input-and-run cycle with the keyboard. Make the input prompt clear to a screen reader and place the answer in a predictable output location. Ensure enlarged prompts and output do not overlap or become clipped.
+- **Keyboard:** complete the input-and-run cycle using only the keyboard. Confirm that the user can correct an entry and recover from an error.
+- **Screen reader or braille:** ensure each prompt clearly states what information is expected. Check that error and success messages are spoken or available in braille and appear in a predictable order.
+- **Magnification:** verify that enlarged prompts, input areas, and results do not overlap or become clipped. Make sure the focus or caret is visible while entering data.
 
-For this lesson, record the device, operating system, browser or editor, screen reader or magnifier, and relevant settings used. Mark a check as **not tested** when you did not run it; do not report an assumption as a pass.
+## Save as evidence
 
-## Knowledge check
+Keep both program versions, one valid input example, one invalid input example, and a short explanation of what validation does.
 
-1. What is one idea from this lesson that you can explain in your own words?
-2. What did you ask the LLM to do, and what did you decide for yourself?
-3. What evidence shows that the result worked—or what still needs testing?
+## Check your understanding
+
+1. What is a variable?
+2. Why does `input` return text?
+3. What should a program do when a user enters invalid data?
 
 ## Reflection
 
-What is one thing you understand better now, and what is one next step you can complete without asking the LLM to do all the work?
+What information should your program ask for—and what information does it not need?

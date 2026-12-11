@@ -5,41 +5,67 @@
 ## Learning objectives
 
 - Describe keyboard access, screen-reader access, and magnification needs.
-- Identify a barrier in a program workflow.
-- Turn an access need into a testable requirement.
+- Identify barriers in a complete user workflow.
+- Convert a general accessibility concern into a testable requirement.
+- Explain why access needs must influence the design before coding begins.
 
 ## Core idea
 
-Accessibility means people with different ways of accessing information can use the program. A student may navigate by keyboard, listen with a screen reader, read with a magnifier, or combine methods. Accessible design begins with the task and requirements.
+Accessibility means designing information and controls so people with different ways of accessing information can use them. A person may use a keyboard, a screen reader, a refreshable braille display, a screen magnifier, or a combination of methods.
 
-## Demonstration
+These methods reveal different kinds of barriers. A mouse-only menu is a keyboard barrier. An input with no programmatic label is a screen-reader barrier. Text that clips when enlarged is a magnification barrier. A single program can have all three.
 
-“The app should be accessible” is too vague. Stronger requirements include: every action can be completed using the keyboard; each input has a programmatic label; at 200% text zoom no content or control is lost; and messages do not rely on color alone.
+## Demonstration: Make “accessible” measurable
+
+The requirement “the app should be accessible” is too vague to test. Replace it with observable statements:
+
+- A user can complete every essential action without a mouse.
+- Every form field has a meaningful label that is available to assistive technology.
+- Keyboard focus is visible and follows a logical order.
+- Error and success messages are available as text and can be found with a screen reader.
+- Text can be enlarged and the layout remains usable at narrow viewport widths.
+- Meaning is not communicated by color alone.
+
+A good requirement names the task, the expected behavior, and how the behavior will be checked.
+
+> [!IMPORTANT]
+> Accessibility is part of what the program must do. Do not first build a sighted, mouse-only version and assume that an LLM can make it accessible with one final prompt.
 
 ## Work with an LLM
 
-Use an approved tool and fictional or non-sensitive information. The prompt below is a starting point; revise it to match your own requirements.
+> Review this proposed feature: [describe it]. Identify possible barriers for (1) a keyboard user, (2) a screen-reader user who may use speech or braille, and (3) a person using screen magnification. Convert each concern into a measurable requirement and a repeatable test. Separate design suggestions from things that must be tested. Do not claim standards conformance.
 
-> Review this proposed feature: [describe it]. Identify barriers that could affect a keyboard user, a screen-reader user, and a person using screen magnification. Convert each concern into a requirement and a test. Keep requirements specific and do not claim conformance based on a guess.
-
-After the response, ask: What did the model assume? What can I verify? What should I change? Do not paste confidential information, credentials, API keys, or another person's data into an AI tool.
+Ask the LLM to make vague requirements more specific. Decide whether each suggested test really checks the requirement.
 
 ## Independent practice
 
-Choose a familiar app or teacher-provided sample. Describe one task from start to finish. Identify where a student might have to see a control, use a mouse, interpret an unlabeled field, or track a small visual indicator. Write one requirement and one test for each barrier.
+Choose a familiar app or teacher-provided sample. Describe one complete task, from opening the app to reaching the result. Identify where a user might have to:
+
+- See a control that has no text equivalent.
+- Use a mouse or drag an item.
+- Guess what an unlabeled field means.
+- Hear or see an unexplained status change.
+- Track a small visual indicator.
+- Read text that is clipped or hidden when enlarged.
+
+Write one requirement and one test for each barrier you identify.
 
 ## Access-tech review
 
-Trace the complete task by keyboard. Check labels, structure, reading order, and feedback with a screen reader. Check resize, reflow, contrast, focus visibility, and obscured content with magnification. Test a whole task rather than inspecting one control in isolation.
+- **Keyboard:** trace the complete task and record every action. Identify any step that requires a pointer or cannot be activated.
+- **Screen reader or braille:** check headings, labels, control names, reading order, and status/error messages.
+- **Magnification:** check text resizing, reflow, contrast, focus visibility, clipping, and controls that move outside the viewport.
 
-For this lesson, record the device, operating system, browser or editor, screen reader or magnifier, and relevant settings used. Mark a check as **not tested** when you did not run it; do not report an assumption as a pass.
+## Save as evidence
 
-## Knowledge check
+Save a user-task description and at least three accessibility requirements—one for keyboard use, one for screen-reader use, and one for magnification—with a test for each.
 
-1. What is one idea from this lesson that you can explain in your own words?
-2. What did you ask the LLM to do, and what did you decide for yourself?
-3. What evidence shows that the result worked—or what still needs testing?
+## Check your understanding
+
+1. Why is “make the app accessible” not a testable requirement?
+2. Give one keyboard barrier and one screen-reader barrier.
+3. Why should magnification be tested on the complete task?
 
 ## Reflection
 
-What is one thing you understand better now, and what is one next step you can complete without asking the LLM to do all the work?
+Which access requirement would you include in the very first project plan, and how would you test it?

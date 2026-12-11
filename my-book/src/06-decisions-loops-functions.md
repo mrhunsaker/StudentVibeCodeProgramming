@@ -4,52 +4,91 @@
 
 ## Learning objectives
 
-- Recognize an `if` statement and a loop.
+- Explain how a conditional chooses what a program does.
+- Recognize a loop that repeats an instruction.
 - Explain why a function is useful.
-- Ask the LLM to show one concept at a time.
+- Read and describe indentation in Python.
 
 ## Core idea
 
-Programs use conditionals to choose what happens, loops to repeat instructions, and functions to give a name to a reusable task. These ideas help you understand and change generated code.
+Three programming structures appear in many useful programs:
 
-## Demonstration
+- A **conditional** makes a decision based on a condition.
+- A **loop** repeats an instruction or group of instructions.
+- A **function** groups instructions under a meaningful name so they can be used more than once.
 
-A simple decision can respond differently to different values. Read the condition and predict which message will appear before running the code.
+These structures make it possible to build programs that do more than display a single message.
 
-**Example code**
+## Demonstration 1: Make a decision
 
 ```python
 minutes = 20
+
 if minutes >= 15:
     print("Practice goal reached")
 else:
     print("Keep going")
 ```
 
+The condition `minutes >= 15` asks whether the value is at least 15. If it is true, Python runs the first indented block. Otherwise, it runs the `else` block.
+
+## Demonstration 2: Repeat a task
+
+```python
+subjects = ["math", "science", "history"]
+
+for subject in subjects:
+    print(subject)
+```
+
+The `for` loop works through the list one item at a time. The indented instruction runs once for each item.
+
+## Demonstration 3: Give a task a name
+
+```python
+def describe_goal(minutes):
+    if minutes >= 15:
+        return "Practice goal reached"
+    return "Keep going"
+
+message = describe_goal(20)
+print(message)
+```
+
+The function `describe_goal` accepts a value named `minutes` and returns a message. The program can call this function whenever it needs the same decision.
+
+> [!TIP]
+> Ask for one concept at a time. First explain the conditional, then the loop, then the function. A screen-reader user may find a shorter, line-by-line explanation easier to review than a long explanation of three new structures at once.
+
 ## Work with an LLM
 
-Use an approved tool and fictional or non-sensitive information. The prompt below is a starting point; revise it to match your own requirements.
-
-> Teach me the Python `if` statement using this example: [paste code]. First explain it in everyday language, then walk through it one line at a time. Give me two small changes to predict before running. Do not introduce loops or functions until I can explain the decision.
-
-After the response, ask: What did the model assume? What can I verify? What should I change? Do not paste confidential information, credentials, API keys, or another person's data into an AI tool.
+> Teach me the Python [conditional / loop / function] in this example: [paste code]. Explain each line, indentation level, and punctuation mark. First explain what the code does in everyday language. Then give me two small changes to predict before running it. Do not introduce another programming concept until I can explain this one.
 
 ## Independent practice
 
-Change the value of `minutes` and predict the result before running the program. Next, ask the LLM to show a short loop or function as a separate example. Explain what problem the new structure solves.
+1. Change the value of `minutes` and predict the conditional's result before running the code.
+2. Add one item to the `subjects` list and predict how many times the loop will run.
+3. Change the function's threshold or returned message.
+4. Explain the purpose of the function without reading the code.
+
+Ask the LLM for help with one change at a time. Keep a copy of the original code so you can compare changes.
 
 ## Access-tech review
 
-Check that indentation and line editing are possible with the keyboard. Listen to punctuation, indentation, and line breaks; ask for a line-numbered explanation if needed. Ensure indentation and focus remain visible when magnified. Do not use color as the only way to distinguish code or results.
+- **Keyboard:** use the editor's keyboard commands to move between lines, change indentation, save, and run. Verify the commands for the actual editor rather than assuming they are universal.
+- **Screen reader or braille:** listen to indentation, punctuation, and line breaks. If the code is difficult to follow, ask for a numbered explanation that identifies each indented block.
+- **Magnification:** confirm that indentation and the current line remain visible. Avoid narrow code panes that cut off the beginning of lines or make the indentation hierarchy hard to track.
 
-For this lesson, record the device, operating system, browser or editor, screen reader or magnifier, and relevant settings used. Mark a check as **not tested** when you did not run it; do not report an assumption as a pass.
+## Save as evidence
 
-## Knowledge check
+Keep one example of a conditional, one loop, and one function. For each, write one sentence explaining its purpose and one input or change that would produce a different result.
 
-1. What is one idea from this lesson that you can explain in your own words?
-2. What did you ask the LLM to do, and what did you decide for yourself?
-3. What evidence shows that the result worked—or what still needs testing?
+## Check your understanding
+
+1. When does an `else` block run?
+2. How many times does a loop run when a list contains three items?
+3. Why might a programmer place repeated instructions inside a function?
 
 ## Reflection
 
-What is one thing you understand better now, and what is one next step you can complete without asking the LLM to do all the work?
+Which structure helps you most with the problem you want to solve, and why?
