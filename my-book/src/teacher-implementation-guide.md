@@ -6,6 +6,9 @@ This guide supports grades 6–12 educators teaching programming with LLM assist
 
 This is an instructional resource, not legal advice or a substitute for district policy, an IEP, a Section 504 plan, an accessibility plan, or consultation with the student's educational team. Follow applicable school and district requirements and the student's established accommodations.
 
+> [!IMPORTANT]
+> Treat every editor, AI interface, browser, runtime, and assistive-technology combination as a configuration to validate—not as accessible by assumption. Vendor documentation and automated checks are useful evidence, but classroom support claims require task-based testing with the intended students and setups.
+
 ## 1. Instructional model
 
 The course moves through six core parts:
@@ -13,7 +16,7 @@ The course moves through six core parts:
 1. **From an idea to a working solution:** use plain-language prompts to solve a small problem and evaluate the response.
 2. **Build a first program:** learn basic Python, use an editor, run and test code, and debug.
 3. **Make software accessible:** learn and test keyboard access, screen-reader structure, and magnification.
-4. **Fix accessibility in an existing program:** identify and remediate real barriers.
+4. **Fix barriers and design accessibility-first:** identify and remediate real barriers, then write accessibility requirements and acceptance tests before coding.
 5. **Become an AI programming partner:** move from plain-language requests to technical prompts and iterative pair-programming.
 6. **Independent accessible programming project:** plan, build, test, explain, and document a small program.
 
@@ -49,7 +52,7 @@ The [Accessible Reading Log Form](projects/accessible-reading-form/README.md) ap
 
 ## 6. Use the consistent lesson format
 
-Each student lesson contains learning objectives, a core idea, a demonstration, an LLM collaboration prompt, independent practice, an access-technology review, evidence to save, a knowledge check, and reflection.
+Each student lesson contains learning objectives, a core idea, a demonstration, an LLM collaboration prompt, independent practice, an access-technology review, a knowledge check, and reflection. Lessons should also identify the evidence students are expected to save.
 
 Students should distinguish what the LLM suggested, what they changed, what they tested, and what remains unknown.
 
