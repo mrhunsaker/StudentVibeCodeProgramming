@@ -6,6 +6,9 @@ These labs test whether students can use a coding environment and a program inde
 
 Use a school-approved programming environment and fictional data. Do not enter passwords, API keys, private student records, accommodation documents, or classmates' personal information into an AI tool.
 
+> [!IMPORTANT]
+> Students must not be required to demonstrate, disclose, or change a disability-related setup in front of classmates. Arrange individual or private testing when appropriate, follow the student's established accommodations, and provide an equivalent route if the lab environment is blocked.
+
 ## Lab A: Keyboard-only programming workflow
 
 **Goal:** Create, save, run, edit, and rerun a small program without using a mouse.
