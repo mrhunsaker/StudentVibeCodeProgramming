@@ -10,16 +10,19 @@ The course starts with a small problem solved through everyday-language prompts 
 
 The mdBook source is in [my-book/src](my-book/src/). Navigation is in [SUMMARY.md](my-book/src/SUMMARY.md), and the book configuration is [book.toml](my-book/book.toml).
 
-The course contains 18 lessons across six parts: problem solving and prompting; Python basics; accessibility foundations; accessibility remediation; technical prompts and AI pair-programming; and an independent capstone.
+The core course contains 18 lessons across six parts. An optional extension adds two deeper Python lessons and an accessible browser-based reading log form project.
 
 ## Start with the practical materials
 
 - [Programming Environment: Selection, Setup, and Accessibility Validation](my-book/src/environment-selection-and-setup.md)
 - [Continuous Project: Accessible Assignment Tracker](my-book/src/projects/assignment-tracker/README.md)
-- [Assignment Tracker Test Plan](my-book/src/projects/assignment-tracker/TEST_PLAN.md)
+- [Python Extension: Collections](my-book/src/19-python-collections-and-data.md)
+- [Python Extension: Errors, Modules, and Tests](my-book/src/20-python-errors-modules-and-tests.md)
+- [Accessible Reading Log Form Project](my-book/src/projects/accessible-reading-form/README.md)
+- [Project Assessment Rubric and Student Portfolio](my-book/src/assessment-rubric-and-portfolio.md)
 - [Curriculum Development Roadmap](my-book/src/future-development-roadmap.md)
 
-The environment guide proposes a candidate VS Code/Python setup and clearly distinguishes vendor documentation from actual student testing. The assignment tracker includes starter code, a reference implementation, and automated functional tests.
+The environment guide proposes a candidate VS Code/Python setup. The projects include starter/reference materials, test plans, and source or functional checks. Hands-on testing with actual student access configurations remains necessary.
 
 ## Accessibility approach
 
