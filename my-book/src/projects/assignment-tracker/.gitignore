@@ -1,0 +1,4 @@
+assignments.json
+assignments.json.tmp
+__pycache__/
+*.py[cod]
