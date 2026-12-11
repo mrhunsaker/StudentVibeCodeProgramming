@@ -1,193 +1,104 @@
-# Teacher Implementation Guide: AI Assistance, Accessibility, and Fair Assessment
+# Teacher Implementation Guide
 
-## Purpose
+## Purpose and scope
 
-This guide supports grades 6–12 educators teaching AI literacy to students who are blind or have low vision, alongside sighted peers. It explains how to set transparent AI-use boundaries, preserve valid assessment, and recognize accessibility technology as access rather than academic misconduct.
+This guide supports grades 6–12 educators teaching programming with LLM assistance to students who are blind or have low vision, alongside sighted peers. It provides a teaching sequence, access expectations, assessment guidance, and implementation cautions.
 
-This is an instructional resource, not legal advice or a substitute for district policy, an individualized education program (IEP), a Section 504 plan, an accessibility plan, or consultation with the student's educational team. Follow applicable school and district requirements and the student's established accommodations.
+This is an instructional resource, not legal advice or a substitute for district policy, an IEP, a Section 504 plan, an accessibility plan, or consultation with the student's educational team. Follow applicable school and district requirements and the student's established accommodations.
 
-## 1. Start with the learning target
+## 1. Instructional model
 
-Before deciding whether AI is allowed, identify what the assignment is intended to measure.
+The course moves through six parts:
 
-Examples:
-- If the target is understanding a science concept, a screen reader reading the source text does not invalidate the assessment.
-- If the target is independent composition, an AI system writing the final paragraph may replace the skill being assessed.
-- If the target is research literacy, students may need to verify sources and explain why a source is credible; an AI-generated bibliography cannot substitute for that work.
-- If the target is keyboarding or a specific software skill, clarify which input and access methods are permitted without penalizing disability-related accommodations.
+1. **From an idea to a working solution:** use plain-language prompts to solve a small problem and evaluate the response.
+2. **Build a first program:** learn basic Python, use an editor, run and test code, and debug.
+3. **Make software accessible:** learn and test keyboard access, screen-reader structure, and magnification.
+4. **Fix accessibility in an existing program:** identify and remediate real barriers.
+5. **Become an AI programming partner:** move from plain-language requests to technical prompts and iterative pair-programming.
+6. **Independent accessible programming project:** plan, build, test, explain, and document a small program.
 
-Write the target in observable terms. Separate the construct being assessed from the format used to access or express learning.
+The progression is from using an LLM to get a solution, to understanding and directing the process that creates a program. Avoid making the main goal “get the AI to write more code.” The intended outcome is student agency and understanding.
 
-## 2. Distinguish access tools, learning supports, and substituted work
+## 2. Access is a course requirement
 
-The same student may use several technologies for different purposes. Do not classify a tool solely by whether it includes AI.
+Plan every lesson and assessment for three access workflows:
 
-| Tool or activity | Typical role | Assessment consideration |
-|---|---|---|
-| JAWS, NVDA, VoiceOver | Screen access through speech and navigation | Usually an access method; do not treat reading assigned material as answer generation |
-| Refreshable braille display | Tactile access to digital text and screen-reader output | Access method; braille input/output is not evidence of outside authorship |
-| Magnification, contrast, reflow | Visual access | Access method |
-| OCR or document recognition | Makes inaccessible print or images readable | Access support; verify fidelity when the content itself matters |
-| Dictation or speech-to-text | Input and expression | Usually an access method; clarify whether transcription or composition is being assessed |
-| Text-to-speech | Reads digital content aloud | Access support; distinguish reading from summarizing or answering |
-| AI explanation or practice quiz | Learning support | Often permitted when declared by assignment rules |
-| AI feedback on a student draft | Feedback support | Define whether suggestions may be accepted and how assistance is disclosed |
-| AI-generated outline, solution, or final response | May substitute for assessed reasoning or authorship | Permit only when aligned with the task; otherwise prohibit or limit and require disclosure |
+- **Keyboard:** reach and operate every required control without a mouse; focus order is logical; focus is visible; no keyboard trap blocks the task.
+- **Screen reader and braille:** page structure, control names, field labels, errors, status messages, code, and output are understandable in speech and/or braille.
+- **Magnification and low vision:** text can be enlarged; ordinary content reflows; controls and labels do not overlap or disappear; contrast and focus visibility remain useful.
 
-This table is a starting point, not a universal classification. A tool's function in a particular task matters. Accessibility is not cheating. Do not require students to justify their use of established accommodations to classmates.
+Do not assume a tool is accessible because it produces text or because one screen reader/browser combination works. Test the editor, AI interface, runtime, terminal, file dialogs, and documentation as separate parts of the workflow.
 
-## 3. Publish an assignment-level AI-use statement
+## 3. Select and test the programming environment
 
-Avoid vague instructions such as "use technology responsibly." State what is allowed, restricted, and prohibited for each task.
+Before students use an environment, test the complete create-save-run-debug workflow with the actual student access technology. Include:
 
-A usable assignment statement should specify:
-- Whether AI tools may be used at all, and which approved tools are available.
-- Whether brainstorming, explanations, practice questions, translation, feedback, outlining, editing, coding, or drafting are permitted.
-- Which parts must be completed independently.
-- What sources students must consult and how claims and citations must be verified.
-- What disclosure is required and where it belongs.
-- Whether students may be asked to explain their process or demonstrate learning in another accessible format.
-- What to do when an AI tool is inaccessible, unavailable, or produces an error.
+- Creating and naming a file.
+- Editing code and navigating lines.
+- Saving, reopening, and organizing files.
+- Running code and finding output.
+- Finding errors and returning to the relevant line.
+- Using menus, dialogs, extensions, terminal panels, and settings.
+- Reading code punctuation, indentation, and longer lines.
+- Zooming and navigating at magnified settings.
 
-### Sample policy language
+A text-based editor and command-line workflow may be appropriate for some students, but do not assume it is automatically accessible. The student's preferred setup and the tested workflow determine suitability. Do not require students to change screen readers, braille settings, or magnification tools to match the teacher's device.
 
-**Permitted:** You may use your approved screen reader, braille display, magnification, OCR, dictation, and other assigned access tools. You may use the approved AI tool to explain a concept or generate practice questions. You must complete the final analysis yourself.
+## 4. Use the consistent lesson format
 
-**Not permitted for this task:** Do not ask AI to write the final response, solve the assessed problems, invent sources, or impersonate another person.
+Each student lesson contains learning objectives, a core idea, a demonstration, an LLM collaboration prompt, independent practice, an access-technology review, a knowledge check, and reflection.
 
-**Disclosure:** Briefly identify the tool and the type of assistance used. Describe what you did yourself. Do not include private account details or sensitive information.
+The lesson format keeps the learning objective explicit and requires evidence rather than repetition of an AI-generated claim. Students should distinguish what the LLM suggested, what they changed, what they tested, and what remains unknown.
 
-**If uncertain:** Ask before using the tool. If an approved tool is inaccessible, tell the teacher and use an equivalent accessible path without penalty.
+## 5. Scaffold by age and experience
 
-Adapt this language to the actual learning target and school policy.
+For grades 6–8, use shorter prompts, concrete examples, small programs, guided debugging, and teacher-provided test cases. Focus on explaining behavior and making one change at a time.
 
-## 4. Assess learning, not the polish of the artifact
+For grades 9–12, expect more independent requirements, edge cases, test design, code review, accessibility issue reports, and explanations of technical trade-offs. Students can compare multiple implementation strategies and document limitations.
 
-A polished product is not sufficient evidence of understanding, whether it was created with AI or without it. Use multiple forms of evidence tied to the learning target.
+Keep the accessibility requirements in both pathways. Adjust pacing and program complexity, not whether students receive keyboard, screen-reader, or magnification access.
 
-Useful methods include:
-- **Process checkpoints:** topic choice, initial notes, outline, draft, revision, and source log.
-- **Brief conferences:** ask students to explain a decision, define a key concept, or describe why they accepted or rejected feedback.
-- **Transfer tasks:** present a new but related example and ask students to apply the same concept.
-- **Oral, written, or braille explanations:** allow students to choose an accessible response mode that measures the same target.
-- **In-class demonstrations:** ask students to solve a representative problem or explain a reasoning step using their usual access technology.
-- **Source verification:** ask students to locate a cited source and connect a claim to the source's actual content.
-- **Reflection and disclosure:** ask students to describe where AI or other support entered the process and what they changed or verified.
+## 6. Teach responsible LLM use
 
-Do not use a single detector score or an AI-detection tool as proof that a student cheated. Such tools can produce false positives and false negatives. If authorship is in question, use a fair, transparent conversation and additional evidence relevant to the assignment.
+- Use only school-approved tools and respect age and account requirements.
+- Use fictional data; do not submit credentials, API keys, student records, accommodation documents, or personal information.
+- Treat generated code as untrusted until reviewed and tested.
+- Ask the model to explain unfamiliar syntax and changes.
+- Prefer small changes and repeatable tests over replacing whole projects.
+- Require students to run tests and record actual results.
+- Do not let the model invent evidence, claim tests passed, or declare accessibility without testing.
+- Make disclosure expectations clear. Students should identify what they asked the model to do and what they did themselves.
 
-## 5. Use an equitable assessment workflow
+Access technology such as a screen reader, braille display, magnifier, OCR, or dictation should not be treated as suspicious or as evidence of AI authorship. Assess the skill the task is intended to measure.
 
-1. **Define the construct.** Identify the knowledge or skill being measured.
-2. **Identify access requirements.** Confirm accessible source files, compatible platforms, and established accommodations before the assignment begins.
-3. **Set AI boundaries.** State permitted and prohibited uses in concrete terms.
-4. **Offer equivalent formats.** Provide text, structured documents, accessible digital content, and other formats needed for independent access.
-5. **Collect process evidence.** Use proportionate checkpoints rather than surveillance.
-6. **Evaluate the target.** Score the student's reasoning and demonstrated learning, not speed, visual presentation, or the use of speech or braille.
-7. **Discuss anomalies.** Ask neutral questions and allow the student to explain their process before drawing conclusions.
-8. **Provide a correction path.** If expectations were unclear, clarify them and apply policy consistently.
-9. **Review barriers.** If a student could not access the assignment or tool, remedy the barrier before interpreting missing work as lack of learning.
+## 7. Assessment
 
-## 6. Sample rubric dimensions
+Assess both program behavior and student understanding.
 
-Adapt the weights and criteria to the subject and grade. Do not grade students on whether they use a particular assistive technology or on the speed with which they use it.
-
-| Dimension | Evidence of strong performance |
+| Dimension | Evidence |
 |---|---|
-| Subject understanding | Explains key ideas accurately and applies them to a new example |
-| Reasoning and decisions | Shows how conclusions were reached and can explain important choices |
-| Evidence and source quality | Uses sources that exist, are relevant, and support the stated claims |
-| Verification | Checks AI-generated claims and corrects or flags uncertainty |
-| Authorship and disclosure | Accurately describes assistance and identifies independent contributions |
-| Accessibility and communication | Presents work in an accessible format that communicates the required learning |
+| Problem definition | Clear user need and requirements |
+| Programming | Student can explain and modify the code |
+| Functional testing | Test cases, expected outcomes, and actual results |
+| Debugging | Reproducible error, reasoned fix, and retest |
+| Keyboard access | Complete task using keyboard only |
+| Screen-reader access | Controls, errors, and results are meaningful in speech/braille |
+| Magnification | Text, focus, and controls remain usable at enlarged settings |
+| AI partnership | Prompts, review decisions, and student contribution are documented |
+| Reflection | Limits, untested configurations, and next steps are explained |
 
-A student's response may be spoken, typed, dictated, written in braille, or delivered through another equivalent mode. The rubric should measure the same learning target across modes.
+Do not grade typing speed, navigation speed, use of a particular screen reader, or disclosure of disability-related information. Do not penalize a student because an external service has an access barrier; provide an equivalent route that preserves the learning objective.
 
-## 7. Handling suspected AI misuse fairly
+## 8. Capstone expectations
 
-When work raises a concern:
-- Do not publicly accuse or shame the student.
-- Do not rely solely on an AI detector, writing-style impression, or a student's use of assistive technology.
-- Revisit the assignment directions and confirm that AI boundaries were explicit.
-- Ask the student to describe their process, sources, and decisions in a neutral conference.
-- Offer an accessible way to demonstrate the relevant learning.
-- Consider process artifacts and prior checkpoints in context; do not assume that a change in writing style proves misconduct.
-- Apply school policy consistently and document the evidence and steps taken.
+A suitable project is small and text-first: a study-session planner, reading list, practice log, assignment tracker, or another student-selected tool. Require a project brief; readable source code; a prompt/work log; functional tests; keyboard, screen-reader, and magnification test records; a student explanation; and known limitations.
 
-If the concern involves deepfakes, impersonation, harassment, threats, or private information, follow the school's safeguarding, student-support, and reporting procedures. Avoid redistributing harmful synthetic media.
+A small program that the student can explain and test is stronger evidence of learning than a large generated application the student cannot explain.
 
-## 8. Teach citation verification explicitly
+## 9. Respond to access barriers
 
-AI systems may invent article titles, authors, quotations, page numbers, URLs, or identifiers. Teach students to:
-1. Search for the source in a library catalogue, publisher site, or trusted database.
-2. Confirm that the author, title, publication, and date match.
-3. Open the source and check that it actually supports the claim or quotation.
-4. Record the real source details from the source itself.
-5. Omit a source that cannot be verified; never repair a fabricated reference by guessing.
+When a student reports a barrier, stop the blocked activity, record the environment and reproducible steps, and provide an equivalent route. Do not require the student to troubleshoot an inaccessible product as the price of participating. Use the [When a Coding or AI Tool Is Not Accessible](accessible-learning-alternatives.md) guidance and report the issue through an approved channel.
 
-For younger students, use teacher-provided sample references and a guided checklist. For older students, require a short source audit or annotated bibliography.
+## 10. Release and classroom review
 
-## 9. Protect student privacy
-
-- Use school-approved tools and accounts.
-- Do not ask students to upload IEPs, Section 504 plans, medical information, student records, private messages, or classmates' data to an AI system.
-- Use fictional or de-identified examples for practice.
-- Explain that product data handling varies; do not promise that a chatbot conversation is private or confidential.
-- Follow school retention, consent, and data-governance requirements.
-- Do not use AI-generated inferences to label a student's disability, ability, behavior, or educational needs.
-
-## 10. Plan for accessible teaching materials
-
-Before instruction:
-- Provide lesson materials in structured, screen-reader-compatible digital formats.
-- Use real headings, descriptive link text, and meaningful table headers.
-- Do not convey instructions through color, position, or images alone.
-- Provide text alternatives for diagrams, charts, screenshots, and videos.
-- Ensure that forms, quizzes, and collaborative tools support keyboard navigation.
-- Share files in advance so students can configure their preferred technology.
-- Test the complete workflow with JAWS, NVDA, VoiceOver, and refreshable braille displays where those are used in the learning environment.
-- Include students with disabilities in usability feedback without making them responsible for fixing the product.
-
-## 11. Suggested implementation sequence
-
-### Before the unit
-- Review district AI and acceptable-use policies.
-- Identify approved tools and privacy constraints.
-- Coordinate with the student's educational team as appropriate.
-- Test materials and workflows with relevant assistive technology.
-- Prepare an accessible non-AI alternative for tool outages or access barriers.
-
-### During the unit
-- Teach AI limitations, verification, privacy, bias, misuse, and academic integrity.
-- Model transparent disclosure.
-- Give students practice distinguishing access support from generated answers.
-- Use fictional scenarios and safe, non-operational examples for deepfakes and impersonation.
-- Invite students to report barriers without penalty.
-
-### After the unit
-- Review student work using the stated learning targets.
-- Gather feedback on accessibility and clarity of AI-use rules.
-- Revise instructions where students misunderstood permitted support.
-- Document unresolved accessibility barriers and escalate them through appropriate school channels.
-
-## 12. Teacher reflection
-
-1. What skill was each assessment intended to measure?
-2. Could a student using speech, braille, OCR, or dictation demonstrate that skill on equal terms?
-3. Were AI-use boundaries clear before students began?
-4. Did assessment rely on process evidence and demonstrated understanding rather than detector scores?
-5. Were students able to verify citations and disclose assistance honestly?
-6. What tool or material needs accessibility remediation before the next class?
-
-## Further reading and policy alignment
-
-Consult current documentation and local policy rather than relying on static command lists or assumptions about product behavior:
-- W3C Web Accessibility Initiative (WAI): https://www.w3.org/WAI/
-- CAST Universal Design for Learning Guidelines: https://udlguidelines.cast.org/
-- U.S. Department of Education, Office of Educational Technology: https://tech.ed.gov/
-- JAWS product support: https://www.freedomscientific.com/
-- NVDA user guide and support: https://www.nvaccess.org/
-- Apple VoiceOver User Guide: https://support.apple.com/guide/voiceover/welcome/mac
-- International Braille and Technology Center resources: https://www.nfb.org/programs-services/center-excellence-nonvisual-access/ibtc
-
-Check current district guidance and applicable requirements before adopting an assessment or technology policy.
+Use the [Accessibility Testing Playbook](accessibility-testing-playbook.md) and [Accessibility and Release Checklist](accessibility-and-release-checklist.md). Record configurations actually tested. A successful build or automated scan is not proof that a student can complete a task. Avoid claims of universal accessibility or formal conformance without a suitable evaluation.
