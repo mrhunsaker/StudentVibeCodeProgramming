@@ -1,20 +1,36 @@
 # Course Overview and Learning Goals
 
-## Why learn about AI?
-Artificial intelligence is already part of search, writing tools, translation, navigation, accessible technology, and many other systems. Learning how it works can help you make informed choices. AI can increase access and independence, but it can also produce false information, repeat unfair stereotypes, expose private information, and make it easier to misrepresent someone else's work as your own.
+## Purpose
 
-The goal is not to use AI for everything. The goal is to know when it helps, when it does not, and how to remain responsible for your choices.
+**From Vibe Coding to Programming for Students with Visual Impairments** helps students in grades 6–12 move from using an LLM to solve a simple problem toward building and explaining accessible programs. The course is designed with students who are blind or have low vision in mind and can also be used by sighted classmates.
+
+Students begin with everyday-language prompts. They learn that LLM output must be reviewed, understood, and tested. They then learn basic programming concepts and develop the habits needed to plan, implement, debug, refactor, and document a program with an AI partner.
+
+## Learning progression
+
+1. **Solve a simple problem with an LLM.** Describe a need, ask for a proposed solution, and decide whether it meets the need.
+2. **Build a small program with an LLM.** Learn the basic structure of a program and use the LLM to explain, generate, and modify code.
+3. **Add accessibility to a program with an LLM.** Identify barriers and test keyboard operation, screen-reader behavior, and magnification.
+4. **Build an accessible program with an LLM.** Make access requirements part of the initial plan, implementation, and acceptance tests.
+5. **Become an AI programming partner.** Progress from plain-language prompts to technical instructions and an iterative pair-programming process.
 
 ## Course outcomes
-Students completing this course will demonstrate five areas:
-1. **AI literacy:** Describe generative AI, language models, training patterns, and common limitations.
-2. **Effective use:** Ask focused questions, provide relevant non-sensitive context, and refine prompts.
-3. **Critical evaluation:** Verify important claims, identify uncertainty, and reject unsupported output.
-4. **Ethical judgment:** Protect privacy, recognize bias and misuse, and follow academic-integrity expectations.
-5. **Accessible participation:** Navigate AI tools with keyboard and assistive technology, identify inaccessible features, and request equivalent access.
 
-## Suggested pacing
-The course contains ten lessons. A teacher may use one lesson per class period or divide activities across shorter sessions. The sequence is designed for grades 6–12; teachers should adjust discussion depth and writing expectations, not remove accessibility or integrity expectations.
+By the end of the course, students can:
+
+- Translate an everyday problem into requirements and a small implementation plan.
+- Ask an LLM for targeted explanations, examples, code changes, tests, debugging help, refactoring, and documentation.
+- Explain the purpose of code they use and identify assumptions that need verification.
+- Run a program, create test cases, interpret errors, and confirm fixes.
+- Describe keyboard operation, focus order, screen-reader structure, labels, status feedback, text enlargement, and reflow.
+- Record accessibility test evidence and report barriers with reproducible steps.
+- Plan and build a modest program with accessibility acceptance criteria from the beginning.
+- Explain what they contributed, what the LLM contributed, and what remains untested.
+
+## Six parts and 18 lessons
+
+The sequence moves from problem solving and plain-language prompting, through Python fundamentals, testing and debugging, accessibility foundations, remediation, technical prompting, AI pair-programming, and an independent capstone. Teachers may adjust pacing and complexity while keeping access requirements and learning objectives intact.
 
 ## Essential message
-AI may help you think, practice, explore, and access information. It must not replace your learning, your judgment, or your responsibility. You are the author of work you submit only when the ideas and work are genuinely yours and any permitted assistance is disclosed according to assignment rules.
+
+An LLM can help you think and build, but it does not take responsibility for the result. You are responsible for understanding the program, testing its behavior, protecting data, and checking whether people can use it with their access methods. Accessibility is a design requirement, not a final cosmetic layer.

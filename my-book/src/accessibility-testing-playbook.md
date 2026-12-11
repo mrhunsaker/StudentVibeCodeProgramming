@@ -1,177 +1,76 @@
-# Accessibility Testing Playbook for the Student AI Literacy Book
+# Accessibility Testing Playbook for Student Programs
 
 ## Purpose
 
-Use this playbook to evaluate the published mdBook and the AI workflows demonstrated in it. It separates source review, automated checks, keyboard testing, assistive-technology testing, and student usability feedback. Passing one layer does not prove the others pass.
+Test a program as a complete task. This playbook focuses on keyboard operation, screen-reader access (speech and/or braille), and screen magnification/low vision. Automated checks can help find some problems, but they do not replace manual testing with the intended access methods.
 
-This is a practical quality-assurance procedure, not a WCAG conformance claim or certification. Record actual results; do not mark a test as passed because the Markdown looks correct.
+## Test the whole task
 
-## 1. Test scope and environment
+Choose one user task, such as adding and reviewing an assignment. Start before the user opens the program and continue until the task is complete. Record expected and actual behavior.
 
-Test both the learning book itself and any external AI service students are expected to use. The book and an AI service are separate products and may have different accessibility barriers.
+For each test, record the device, operating system, browser or editor, program version, screen reader or magnifier, and relevant settings. Use the student's established configuration. Do not assume different screen readers, browsers, braille displays, or magnifiers behave identically.
 
-For each test session, record:
-- Date and tested URL or commit.
-- Device type and operating system version.
-- Browser and version.
-- Screen reader and version, if used.
-- Refreshable braille display and connection mode, if used.
-- Zoom, magnification, contrast, speech, and other relevant settings.
-- Tester role (student, educator, accessibility specialist, or developer); do not record unnecessary disability or medical details.
+## Keyboard-only test
 
-Use school-approved test accounts and fictional data. Do not enter real student information.
+1. Start at the program's normal entry point.
+2. Use the keyboard to reach every field, button, menu, link, dialog, and action needed.
+3. Use Tab and Shift+Tab where standard focus navigation applies; use Enter, Space, arrow keys, and Escape where appropriate.
+4. Confirm that focus order follows the task and current focus is visible.
+5. Open and close menus and dialogs. Confirm focus does not become trapped.
+6. Submit valid and invalid data. Confirm the user can recover from an error.
+7. Complete the task without a mouse, touch gesture, or drag-only action.
 
-## 2. Source and content review
+Record controls that cannot be reached or activated, unexpected focus jumps, keyboard traps, missing focus indicators, and actions with no keyboard equivalent.
 
-Review the Markdown and generated HTML for:
+## Screen-reader test
 
-- One clear page-level heading and a logical heading hierarchy.
-- Descriptive page titles and link text that make sense out of context.
-- Real ordered and unordered lists rather than manually typed symbols.
-- Tables only when tabular relationships are necessary, with a header row and simple structure.
-- No instructions that depend only on color, location, shape, or visual appearance.
-- Text alternatives for informative images; decorative images should not add noise.
-- Text equivalents for charts, diagrams, and visual data.
-- Clear labels and instructions for forms and interactive controls.
-- Plain language, defined technical terms, and explanations for abbreviations.
-- No reliance on emoji, special characters, or ASCII art to convey essential meaning.
-- No unexplained screen-reader keystrokes that may vary by version or configuration.
+1. Identify the page/application title and main heading.
+2. Navigate by headings, landmarks, links, form controls, and buttons where available.
+3. Confirm that each field and action has a meaningful accessible name, role, and state.
+4. Enter information and submit. Confirm validation errors and success/status messages can be found.
+5. Locate and review the result. Check reading order, headings, lists, tables, code, and links.
+6. Repeat with an error case and a longer result.
+7. With a refreshable braille display, check panning, cursor routing, punctuation, line breaks, and unexpected cursor movement.
 
-Prefer short paragraphs, descriptive headings, and lists. Avoid wide tables and long unbroken URLs in student-facing material.
+Test the student's usual screen reader/browser combination, such as JAWS, NVDA, or VoiceOver where available. Commands differ by product and platform; do not require unfamiliar commands solely for a lesson.
 
-## 3. Keyboard-only test of the rendered book
+Record unlabeled controls, misleading announcements, missing headings, confusing reading order, unannounced updates, inaccessible errors, unreadable code punctuation, and braille-specific issues.
 
-Use the actual published or locally rendered site.
+## Magnification and low-vision test
 
-1. Load the book and navigate without a mouse.
-2. Find and activate the skip link, if present.
-3. Move through the table of contents, page content, search, theme controls, and navigation links using the keyboard.
-4. Confirm that focus is visible and does not disappear behind sticky headers or overlays.
-5. Confirm that focus order follows the reading and interaction order.
-6. Open and close navigation or search controls. Check that focus remains understandable and can return to the invoking control.
-7. Use the search field, submit a query, and navigate the results.
-8. Follow a lesson link and return to the previous location.
-9. Confirm that no keyboard trap prevents moving away from a control.
-10. Repeat at narrow viewport widths and high zoom.
+1. Use the student's usual magnification, browser zoom, text size, contrast, and pointer/focus settings.
+2. Enlarge text to at least 200% where the environment allows.
+3. Reduce viewport width and check whether ordinary content reflows without loss of information or functionality.
+4. Check clipped text, overlapping controls, fixed-height panels, truncated labels, and unnecessary horizontal scrolling.
+5. Navigate with the keyboard and verify focus remains visible and is not hidden behind sticky content.
+6. Check contrast and ensure errors, selection, and status are not communicated by color alone.
+7. Verify that the student can keep their place while moving around the magnified viewport.
 
-Record each failure with the page, control, steps, expected behavior, actual behavior, and severity.
+Record hidden/clipped content, lost focus, contrast issues, difficult-to-track focus, controls outside the viewport, and scrolling that blocks an ordinary task.
 
-## 4. Screen-reader test
+## Test report template
 
-Use the student's established screen reader and browser pairing. Do not require every student to use the same screen reader.
-
-Test:
-- Page title and main heading are announced meaningfully.
-- Heading navigation exposes a logical outline.
-- Navigation landmarks and main content can be located.
-- Links have meaningful names and destinations.
-- Lists are announced as lists and preserve their item order.
-- Tables, where used, expose header relationships.
-- Search controls have labels, and results are announced or discoverable.
-- Focus and reading cursor behavior remain predictable after navigation.
-- Theme and navigation controls expose their names and states.
-- New content or status changes are not silent or excessively repetitive.
-- The student can return to the table of contents and continue reading.
-
-For an AI service, also test prompt entry, submission, response discovery, response reading, response actions, history, dialogs, file controls, and error messages. A readable answer alone is not an accessible workflow.
-
-## 5. Braille review
-
-When a refreshable braille display is available:
-- Check that headings, lists, punctuation, links, and table relationships remain understandable.
-- Review abbreviations, mathematical notation, code, and unusual symbols.
-- Confirm that panning and cursor routing work in long responses.
-- Check whether streaming updates interrupt reading or unexpectedly move the cursor.
-- Ensure that tables and charts have a meaningful linear text equivalent.
-- Record the display and screen-reader configuration used, without assuming that every display behaves identically.
-
-Do not treat a braille display as a separate substitute for screen-reader testing; test the combination the student actually uses.
-
-## 6. Visual access and reflow
-
-For users who rely on magnification or low-vision settings, check:
-- Text can be enlarged substantially without clipping or loss of content.
-- Content reflows at narrow widths without requiring two-dimensional scrolling for ordinary paragraphs.
-- Text and controls remain distinguishable in supported themes and contrast settings.
-- Focus indicators remain visible.
-- Links can be distinguished from surrounding text without relying on color alone.
-- No content flashes or moves in a way that prevents reading.
-- Browser zoom does not hide navigation or controls.
-
-Ask the student which magnification, contrast, and display settings they normally use. Do not assume a single low-vision configuration.
-
-## 7. Content equivalence review
-
-For every visual or interactive learning activity, ask:
-- What is the learning objective?
-- What information does the visual presentation communicate?
-- Is that information available in a text-first equivalent?
-- Does the alternative preserve the same reasoning demand?
-- Can a student complete the task independently with their usual access technology?
-
-An alternative should not remove essential content or lower the intellectual expectation. For example, if students analyze a chart, provide its labels and underlying data in an accessible structure—not merely a vague sentence about what the chart looks like.
-
-## 8. Severity and issue reporting
-
-Classify barriers by their effect on completing the learning task:
-
-- **Blocker:** a student cannot reach or complete an essential lesson or assessment.
-- **High:** a major function is unavailable or the student needs substantial assistance.
-- **Moderate:** a function is difficult or has a workaround that costs significant time or independence.
-- **Low:** a minor inconvenience that does not materially prevent task completion.
-
-Issue report template:
-
-- **Page or service:**
-- **Environment:** device, operating system, browser, screen reader/display, versions.
+- **Program and version:**
+- **Task being tested:**
+- **Device and operating system:**
+- **Browser/editor/runtime:**
+- **Access technology and version/settings:**
 - **Starting point:**
 - **Steps to reproduce:**
 - **Expected result:**
 - **Actual result:**
-- **Impact on learning or independence:**
-- **Workaround, if any:**
-- **Severity:**
-- **Suggested remediation:**
+- **Impact on task completion or independence:**
+- **Workaround:**
+- **Status:** pass / issue / blocked / not tested
+- **Suggested next change:**
 
-Avoid posting private student data, account details, or identifiable recordings in public issues.
+Do not include names, student records, credentials, private conversations, or identifiable recordings in a public issue report.
 
-## 9. Student usability review
+## Interpreting results
 
-Invite students who use the relevant access technologies to review tasks that matter to them. Participation should be voluntary and supported with time, accessible materials, and a clear feedback route.
+- **Pass:** the tester completed the task independently with the tested configuration.
+- **Issue:** the task was possible but had a barrier or substantial workaround.
+- **Blocked:** an essential part of the task could not be completed.
+- **Not tested:** the configuration or task was not evaluated.
 
-Ask:
-1. Could you find the lesson and understand where you were?
-2. Could you complete the task independently with your usual setup?
-3. Which part took the most effort?
-4. Did any information appear only visually?
-5. Did the response format work in speech, braille, or magnification?
-6. What one change would make the task easier without changing what it teaches?
-
-Do not make students responsible for certifying a product or fixing its accessibility. Compensate or recognize student testing work according to school practice.
-
-## 10. Release decision
-
-Do not publish a claim such as "fully accessible" based only on automated tools or source inspection. Before release:
-- The mdBook build passes.
-- Every navigation entry resolves.
-- Keyboard testing is complete.
-- Screen-reader testing is complete with available representative configurations.
-- Braille and low-vision checks are recorded where relevant to the intended audience.
-- Blocker issues are fixed or a clearly communicated equivalent path is provided.
-- Remaining limitations and known barriers are documented.
-- A maintainer reviews the evidence and approves the release.
-
-## Test record
-
-| Test area | Environment | Result (pass / issue / not tested) | Issue link or notes |
-|---|---|---|---|
-| mdBook build and internal links | CI | | |
-| Keyboard navigation | | | |
-| JAWS + browser | | | |
-| NVDA + browser | | | |
-| VoiceOver + browser | | | |
-| Refreshable braille display | | | |
-| Magnification and reflow | | | |
-| Student usability feedback | | | |
-
-A "not tested" result is not a pass. State which configurations were unavailable.
+A successful build, a clean automated scan, or a code review is not proof that a student can complete the task. Record the configurations actually tested and known limitations.

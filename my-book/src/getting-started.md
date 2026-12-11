@@ -1,28 +1,42 @@
-# Welcome: AI Literacy for Students
+# Welcome: From Vibe Coding to Programming
 
-This course is for students in grades 6–12, including students who are blind or have low vision. It explains what artificial intelligence (AI) can do, how to use it as a learning and accessibility tool, and how to recognize when its use is unsafe, unfair, dishonest, or not helpful.
+This course is for students in grades 6–12, including students who are blind or have low vision. You begin by explaining a problem in everyday language and asking a large language model (LLM) to help. Then you learn how programs work, build small programs, and become a more capable partner with the LLM.
 
-You do not need to see pictures, diagrams, colors, or animations to complete this course. All essential instructions and information are provided in text. Activities can be completed with a keyboard and screen reader, magnification, braille display, or another access method.
+The goal is not to copy code that an AI produces. The goal is to understand what the code is intended to do, change it, test it, find errors, and explain your decisions.
+
+## Accessibility is part of the course
+
+Every activity should be usable with a keyboard and with the student's usual access technology:
+
+- **Keyboard access:** reach and operate every required control without a mouse; maintain logical focus order and visible focus.
+- **Screen readers and braille:** use meaningful labels, headings, control names, status messages, and predictable reading order.
+- **Screen magnification and low vision:** enlarge text, preserve contrast and visible focus, and keep content usable as the viewport becomes narrow.
+
+You do not need to see a picture, diagram, color, or animation to complete a required task. No student should be graded on typing speed, navigation speed, or using one specific access-technology product.
 
 ## What you will learn
-- Explain what generative AI is and why it sometimes makes mistakes.
-- Identify ways AI can support learning, creativity, communication, and access.
-- Write clear prompts that do not reveal private information.
-- Check AI answers instead of assuming they are true.
-- Recognize bias, misinformation, unsafe requests, and fabricated sources.
-- Explain when AI assistance is allowed and when it becomes academic dishonesty.
-- Disclose AI assistance honestly and identify your own contribution.
-- Use accessible, keyboard-operable workflows and report barriers.
 
-## How the course works
-Read the lessons in order. Each lesson includes key ideas, examples, and activities. You can work independently, with a teacher, or with a trusted support person. You may use a screen reader, braille display, keyboard, speech input, magnification, or other approved access technology.
+- Turn an everyday problem into a clear prompt and testable plan.
+- Ask an LLM for explanations before asking it to write code.
+- Build and change small Python programs.
+- Use input, output, variables, decisions, loops, and functions.
+- Save, run, test, debug, and explain programs.
+- Plan for keyboard access, screen-reader support, and magnification from the start.
+- Find and fix barriers in an existing program.
+- Move from plain-language prompts to precise technical instructions.
+- Pair-program with an LLM using small changes, tests, review, refactoring, and documentation.
+- Complete an independent accessible programming project.
 
-When an activity asks you to inspect an image or visual layout, an equivalent text description or nonvisual route is provided. You should never be graded on information available only visually.
+## How lessons work
 
-## Important rule about AI tools
-Use only AI tools your school, teacher, and family permit. Some tools have minimum-age requirements or collect personal information. Do not create an account or enter information just because a lesson mentions a tool. You can complete every core activity using the sample prompts and fictional examples in this book.
+Every lesson follows the same structure: learning objectives, core idea, demonstration, an LLM collaboration prompt, independent practice, an access-technology review, a knowledge check, and reflection.
 
-## Grade levels
-Students in grades 6–8 should focus on explaining ideas in their own words, recognizing safe and unsafe choices, and practicing disclosure. Students in grades 9–12 should also evaluate evidence, compare tool outputs, analyze complex ethical cases, and explain how AI assistance affects authorship and assessment.
+Use your established screen reader, braille display, keyboard, magnifier, high-contrast settings, or other approved access methods. Do not change a student's access setup just to make an activity easier for the teacher.
 
-Begin with [Course Overview and Learning Goals](summary.md), then continue through the lessons using the table of contents.
+## Tools, accounts, and privacy
+
+Use only tools approved by your school and family and permitted for your age. Do not create an account or enter personal information simply because a lesson mentions an AI tool. Use fictional information. Never paste passwords, access tokens, API keys, private student records, accommodation documents, or another person's personal data into an AI system.
+
+The course examples use Python, but the teacher may select another programming environment when it has been checked for the required access workflows. A tool that generates readable code is not automatically an accessible editor or runtime.
+
+Begin with [Course Overview and Learning Goals](summary.md), then follow the lessons in the table of contents.

@@ -1,19 +1,19 @@
 [book]
-title = "Student AI Literacy and Accessibility"
-authors = ["Student AI Literacy Curriculum"]
+title = "From Vibe Coding to Programming for Students with Visual Impairments"
+authors = ["Student Accessible Programming Curriculum"]
 language = "en"
 src = "src"
 
 [output.html]
 default-theme = "rust"
 preferred-dark-theme = "navy"
-git-repository-url = "https://github.com/mrhunsaker/Student_LLM_Training"
+git-repository-url = "https://github.com/mrhunsaker/StudentVibeCodeProgramming"
 git-repository-icon = "fab-github"
 additional-css = ["custom.css"]
-edit-url-template = "https://github.com/mrhunsaker/Student_LLM_Training/edit/main/my-book/{path}"
+edit-url-template = "https://github.com/mrhunsaker/StudentVibeCodeProgramming/edit/main/my-book/{path}"
 smart-punctuation = true
 sidebar-header-nav = true
-site-url = "/Student_LLM_Training/"
+site-url = "/StudentVibeCodeProgramming/"
 
 [build]
 build-dir = "docs"

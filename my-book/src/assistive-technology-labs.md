@@ -1,121 +1,85 @@
-# Assistive Technology Labs: JAWS, NVDA, VoiceOver, and Braille
+# Assistive Technology Labs: Keyboard, Screen Readers, Braille, and Magnification
 
 ## Purpose and boundaries
 
-These labs help students test whether an AI website or app can be operated and understood with their own access technology. They are not a test of how fast a student navigates or whether every student uses the same commands.
+These labs test whether students can use a coding environment and a program independently with their usual access technology. They are not speed tests and do not require students to use one manufacturer's product or change established settings.
 
-Use a school-approved AI tool, a fictional prompt, and a non-sensitive account or demonstration environment. Never enter passwords, private student records, accommodation documents, or classmates' personal information. Product interfaces and commands change; use the current documentation and the student's established settings. A student should not be required to switch away from their preferred assistive technology.
+Use a school-approved programming environment and fictional data. Do not enter passwords, API keys, private student records, accommodation documents, or classmates' personal information into an AI tool.
 
-## Common test protocol
+## Lab A: Keyboard-only programming workflow
 
-For each environment, record:
-1. Device, operating system, browser, assistive technology, and versions if known.
-2. Whether the page title and main heading are announced.
-3. Whether the prompt field has a meaningful accessible name and role.
-4. Whether all controls can be reached and activated without a mouse.
-5. Whether focus remains predictable after sending a prompt.
-6. Whether the new response is announced or can be located efficiently.
-7. Whether headings, paragraphs, lists, links, and code are navigable in a meaningful order.
-8. Whether menus, dialogs, file controls, and status messages are understandable.
-9. Whether visual-only content has a useful text alternative.
-10. Any barrier, workaround, and reproducible steps.
+**Goal:** Create, save, run, edit, and rerun a small program without using a mouse.
 
-A result can be "works", "works with a workaround", "blocked", or "not tested". Do not infer that a feature is accessible just because one response can be read.
+1. Open the approved editor and create a new file.
+2. Enter a short program such as `print("Keyboard test")`.
+3. Save it with a meaningful filename.
+4. Run it using the documented keyboard workflow for that editor.
+5. Locate and read the output.
+6. Return to the editor, change the text, save, and run again.
+7. Move through menus, file dialogs, and output controls. Check that no step requires pointer-only operation.
 
-## Lab A: JAWS for Windows
+Record the editor/version, keyboard commands, focus order, visible focus, and any blocked step. Verify environment-specific shortcuts in current documentation; do not guess them.
 
-**Goal:** Test a complete prompt-and-response workflow using JAWS with a supported Windows browser.
+## Lab B: Screen-reader programming workflow
 
-1. Start JAWS using the student's usual configuration.
-2. Open the approved AI tool and review the page title and heading structure.
-3. Use JAWS navigation methods familiar to the student to inspect headings, links, buttons, and form fields. Confirm that the prompt input is identified by a meaningful label.
-4. Move to the prompt field, enter: "Explain the water cycle in four short steps. Use headings and a numbered list. Do not include a diagram."
-5. Submit using the control's announced name or the student's normal keyboard method.
-6. Determine whether focus moves, stays, or is lost. Locate the response using heading or reading navigation.
-7. Review the response structure. Check whether controls such as copy, stop, regenerate, and new conversation are named and operable.
-8. Repeat with a deliberately long response and check whether navigation remains manageable.
+**Goal:** Complete the same programming task using a screen reader.
 
-**Record:** JAWS version, browser, prompt-field label, response discovery method, focus behavior, and any unlabeled or unreachable controls.
+1. Start the student's usual screen reader and open the approved editor.
+2. Identify the editor, current file, line numbers, and output/terminal.
+3. Enter and save the short program.
+4. Review the code line by line. Check whether punctuation, indentation, and quotes are understandable.
+5. Run the program and locate the output.
+6. Introduce a small error, run again, and locate the error message and line reference.
+7. Correct the error and confirm that output is now as expected.
 
-## Lab B: NVDA for Windows
+Test combinations actually available, such as JAWS or NVDA on Windows, or VoiceOver on Apple platforms. Do not infer that a workflow works with all configurations because it worked with one.
 
-**Goal:** Compare the same workflow with NVDA without assuming it behaves identically to JAWS.
+Record the screen reader/version, editor, output navigation, code-reading experience, error-message access, and workarounds.
 
-1. Start NVDA and open the approved AI tool in a supported browser.
-2. Inspect page landmarks, headings, links, buttons, and form fields using the student's usual NVDA navigation methods.
-3. Confirm that the prompt field's accessible name is meaningful.
-4. Enter: "Give me three practice questions about fractions. Put each question on a separate numbered line. Do not solve them."
-5. Submit the prompt and check whether a status message or new response is announced.
-6. Navigate to the response using the student's normal reading and element-navigation methods.
-7. Test whether keyboard focus can reach any response actions and return to the prompt field.
-8. If the response streams in gradually, check whether announcements are understandable rather than excessively repetitive or silent.
+## Lab C: Braille display review
 
-**Record:** NVDA version, browser, announcements, response reading order, keyboard operation, and differences from the JAWS test. Do not treat differences as student error.
+**Goal:** Check that code, output, and errors remain understandable through a refreshable braille display paired with the student's screen reader.
 
-## Lab C: VoiceOver on macOS or iOS
+1. Connect the display using the student's normal settings.
+2. Navigate to a short code sample and check line breaks, indentation, punctuation, and identifiers.
+3. Run the program and review output across display cells.
+4. Trigger a sample error and locate the line reference.
+5. Test panning and cursor routing. Confirm the student can return to the relevant line and continue editing.
+6. Record issues with symbols, long lines, streaming output, or navigation.
 
-**Goal:** Test the AI workflow using VoiceOver on the student's chosen Apple device.
+Record display/screen-reader configuration, braille input/output settings when relevant, panning behavior, and content that was difficult to interpret.
 
-1. Start VoiceOver and open the approved AI tool in the supported browser or app.
-2. Review the page or screen title and identify the prompt input and available controls.
-3. Use the student's familiar VoiceOver navigation gestures or keyboard commands to move among controls and content.
-4. Enter: "Summarize the causes of the seasons in five plain-language sentences. Do not rely on a picture."
-5. Submit and determine whether the response is announced, where navigation lands, and how the student can review it again.
-6. Check whether menus, dialogs, attachments, and response actions expose useful names and states.
-7. On iOS, verify that the workflow can be completed with the student's usual touch gestures and rotor settings. On macOS, verify keyboard access as well.
+## Lab D: Screen magnification and low vision
 
-**Record:** Device and OS, VoiceOver context, navigation method, response announcement, and any gestures or controls that are difficult to discover.
+**Goal:** Use the programming environment and program with the student's normal magnification and display settings.
 
-## Lab D: Refreshable braille display
+1. Set the student's usual magnification, text size, contrast, and pointer/focus options.
+2. Open the code file and enlarge it. Confirm lines, indentation, and current focus remain trackable.
+3. Move among the editor, menus, terminal, and output while keeping current focus visible.
+4. Increase browser or text zoom to 200% where available and reduce viewport width.
+5. Check whether instructions, code, errors, and controls are clipped or overlap.
+6. Complete the same edit-run-correct task.
 
-**Goal:** Confirm that the prompt-and-response workflow is understandable and operable through a refreshable braille display paired with the student's screen reader.
+Record magnifier/settings, zoom level, reflow behavior, focus visibility, contrast issues, and any loss of context.
 
-1. Connect and configure the display using the student's normal pairing and braille settings.
-2. Confirm that focus, cursor routing, panning, and status information behave as expected in a familiar accessible document before opening the AI tool.
-3. Navigate to the prompt field and confirm its label is understandable in braille.
-4. Enter a short prompt using the student's usual input method, including braille input if supported and preferred.
-5. Submit and review the response across display cells. Check punctuation, list numbering, headings, links, and any code or unusual characters.
-6. Test panning and cursor routing within a long response. Confirm that the student can locate the beginning and end of the response and return to the prompt.
-7. Check whether updates or streaming output interrupt reading or cause the display to jump unexpectedly.
-8. If the tool returns a table, chart, image, or complex layout, determine whether an equivalent linear text representation is available.
+## Lab E: Test the program itself
 
-**Record:** Display make/model if relevant, screen reader, connection mode, braille table and input/output settings if relevant, response structure, panning behavior, and any content that is difficult to interpret.
+Choose a small sample app or web form. Test one user task in all three ways:
 
-## Lab E: Compare and report
+- Keyboard only: can the user reach and operate every action?
+- Screen reader: are controls, errors, and results meaningful in speech/braille?
+- Magnification: can the user read and operate the interface at enlarged settings?
 
-Use the same prompt and same task in two supported configurations when feasible. Do not rank students or devices. Compare the interface behavior.
+Keep results separate by configuration. A tool may work in one combination and fail in another.
 
-| Check | JAWS | NVDA | VoiceOver | Braille display |
-|---|---|---|---|---|
-| Prompt field has a useful name | | | | |
-| Keyboard or device operation works | | | | |
-| Response can be found and reread | | | | |
-| Headings and lists are understandable | | | | |
-| Focus or cursor remains predictable | | | | |
-| Visual content has a text alternative | | | | |
+## Reflection
 
-## Writing an accessibility bug report
+1. Which part of the workflow was easiest to complete independently?
+2. Which barrier had the greatest effect on the task?
+3. What evidence shows that a change fixed the issue?
+4. What configuration was not tested?
+5. Why should a program be checked throughout development rather than only after it is finished?
 
-Use this structure:
+## Teacher note
 
-- **Environment:** device, operating system, browser, assistive technology and version.
-- **Starting point:** page or app and the control being used.
-- **Steps:** numbered steps another tester can repeat.
-- **Expected result:** what should have been announced or happened.
-- **Actual result:** what was announced or happened.
-- **Impact:** what task is blocked or made difficult.
-- **Workaround:** whether another path exists.
-
-Avoid including personal information, student records, or private screenshots/audio in a public bug report.
-
-## Student reflection
-
-1. Which parts of the AI workflow were accessible in your test?
-2. Which barriers affected your ability to work independently?
-3. Did the response structure remain understandable in speech and braille?
-4. What change would make the tool more usable?
-5. Why should accessibility testing include the whole workflow, not only the generated text?
-
-## Teacher and facilitator note
-
-Students may use different screen readers, display configurations, browsers, and navigation strategies. Offer the student's usual device and preferred settings. Provide time, accessible instructions, and a non-AI alternative for the learning objective. Do not grade typing speed, navigation speed, or the disclosure of disability-related information. A student report of a barrier is evidence to investigate, not evidence of student failure.
+Offer students their usual device and access settings. Do not grade typing speed, navigation speed, or disclosure of disability-related information. Student reports are evidence to investigate, not a reason to blame the student. Provide an equivalent route when an environment blocks the learning objective.

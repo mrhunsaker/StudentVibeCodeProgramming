@@ -1,49 +1,49 @@
-# How to Use This Accessible Book
+# Accessibility and Release Checklist
 
-This book is designed to provide essential information in text and to support keyboard, screen-reader, braille, and magnification workflows. No activity should require a student to interpret an image without an equivalent text route.
+Use this checklist for student projects and course updates. A checkbox is evidence only when the listed test was actually performed. Record **not tested** when a configuration was unavailable.
 
-## Reading and navigation
-- Use the table of contents to move between lessons.
-- Each lesson begins with a descriptive level-one heading.
-- Subheadings follow a logical hierarchy.
-- Links use descriptive text rather than "click here."
-- Lists use real Markdown list structure.
-- Tables are used only when tabular relationships are necessary; keep them simple and provide a list alternative when that is easier to navigate.
-- Important information is not communicated by color, position, or image alone.
-- Essential instructions do not depend on a particular screen-reader command.
+## Before coding
 
-## Student access options
+- [ ] The intended user and essential task are described.
+- [ ] Functional requirements are written in observable terms.
+- [ ] Keyboard access is a requirement for every essential action.
+- [ ] Screen-reader names, roles, states, structure, and feedback are planned.
+- [ ] Magnification, text enlargement, reflow, focus visibility, and contrast are planned.
+- [ ] Visual information has a meaningful text equivalent.
+- [ ] Data collection is minimized; no unnecessary personal information is requested.
 
-Students may use a screen reader, refreshable braille display, keyboard, magnification, speech input, OCR, or another approved access method. Commands and behavior vary by device, browser, and software version. Students should be able to use their established access workflows and should not be graded on speed or on using a particular device.
+## During coding
 
-If an AI service is inaccessible, students can use the steps in [When an AI Tool Is Not Accessible](accessible-learning-alternatives.md) to request an equivalent route without losing access to the same learning objective.
+- [ ] Use semantic controls and meaningful labels.
+- [ ] Keep a logical reading and focus order.
+- [ ] Do not rely on color, position, sound, or hover alone to convey meaning.
+- [ ] Ensure errors and status changes are available as text.
+- [ ] Keep code understandable and changes small enough to review.
+- [ ] Ask the LLM to explain generated code before accepting it.
+- [ ] Test after each meaningful change.
 
-## Authoring requirements
+## Before release
 
-Before publishing a change:
-1. The mdBook builds without missing pages or broken internal links.
-2. The table of contents includes every student-facing lesson in the intended order.
-3. Headings are descriptive and sequential.
-4. Links identify their destination.
-5. Instructions can be completed without a mouse.
-6. Interactive controls have accessible names, roles, states, and keyboard behavior.
-7. Informative images have meaningful text alternatives; decorative images are omitted from the reading flow.
-8. Complex charts and diagrams have text equivalents or accessible source data.
-9. Tables have clear headers and are simple enough to navigate.
-10. Content remains understandable when read linearly in speech or braille.
-11. Content reflows at narrow widths and remains usable with magnification.
-12. No student is asked to enter private information to complete an activity or test a tool.
+- [ ] The program builds or runs in the intended environment.
+- [ ] Core functions have expected results and test cases.
+- [ ] Keyboard-only testing covers the complete task.
+- [ ] Screen-reader testing covers inputs, controls, errors, and output.
+- [ ] Braille is reviewed when it is part of the intended workflow.
+- [ ] Magnification/low-vision testing checks text resizing, reflow, focus, and contrast.
+- [ ] Content remains understandable in linear speech and braille.
+- [ ] No required control or message is hidden, clipped, or available only visually.
+- [ ] Known limitations and untested configurations are documented.
+- [ ] A student or reviewer using the relevant access method has had an opportunity to provide feedback.
 
-## Release testing
+## Release decision
 
-Use the [Accessibility Testing Playbook](accessibility-testing-playbook.md) to test the rendered site, not only the Markdown source. The test plan includes keyboard-only operation, screen-reader navigation, braille review, low-vision reflow, content equivalence, and student usability feedback.
+Do not describe a program as “fully accessible” based only on automated checks, source inspection, or a successful build. State which tasks and configurations were tested, what passed, what remains unresolved, and what alternatives are available. Accessibility is evaluated in context of real users, devices, software, and tasks.
 
-Record the browser, operating system, screen reader, braille display (when used), and barriers found. A test that was not run must be recorded as "not tested," not as a pass. Automated checks and a successful build cannot establish that a site is fully accessible.
+## Issue severity
 
-## Important limitation
+- **Blocker:** an essential task cannot be completed.
+- **High:** a major function is unavailable or requires substantial assistance.
+- **Moderate:** the task is possible but a barrier causes significant effort or loss of independence.
+- **Low:** a minor inconvenience that does not materially prevent task completion.
 
-Well-structured Markdown does not by itself prove that every browser, theme, plugin, or AI service is accessible. The book and each external AI service are separate experiences and must be evaluated separately. Do not claim WCAG conformance, certification, or universal accessibility without an appropriate evaluation.
-
-## Reporting a barrier
-
-Tell a teacher or maintainer what you tried, what you expected, what happened instead, which access technology and browser you used, and whether a workaround exists. Avoid including passwords, student records, accommodation documents, or other sensitive information in a public report. Request an equivalent way to access the same learning information.
+For every issue, record environment, starting point, reproducible steps, expected result, actual result, impact, workaround, and suggested fix.
