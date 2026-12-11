@@ -2,6 +2,9 @@
 
 Use this checklist for student projects and course updates. A checkbox is evidence only when the listed test was actually performed. Record **not tested** when a configuration was unavailable.
 
+> [!WARNING]
+> Do not check an item because the code appears to support it, an LLM says it is accessible, or an automated scan reports no issue. Check it only after the stated task has been performed with the relevant access method.
+
 ## Before coding
 
 - [ ] The intended user and essential task are described.
