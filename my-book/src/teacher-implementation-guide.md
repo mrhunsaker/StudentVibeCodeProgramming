@@ -8,7 +8,7 @@ This is an instructional resource, not legal advice or a substitute for district
 
 ## 1. Instructional model
 
-The course moves through six parts:
+The course moves through six core parts:
 
 1. **From an idea to a working solution:** use plain-language prompts to solve a small problem and evaluate the response.
 2. **Build a first program:** learn basic Python, use an editor, run and test code, and debug.
@@ -17,7 +17,9 @@ The course moves through six parts:
 5. **Become an AI programming partner:** move from plain-language requests to technical prompts and iterative pair-programming.
 6. **Independent accessible programming project:** plan, build, test, explain, and document a small program.
 
-The progression is from using an LLM to get a solution, to understanding and directing the process that creates a program. Avoid making the main goal “get the AI to write more code.” The intended outcome is student agency and understanding.
+An optional extension adds [Python collections](19-python-collections-and-data.md), [errors, modules, and tests](20-python-errors-modules-and-tests.md), and the [Accessible Reading Log Form](projects/accessible-reading-form/README.md). Use this extension after students can write and run a basic script. It is not a prerequisite for the original 18-lesson sequence.
+
+The intended outcome is student agency and understanding, not simply getting an LLM to write more code.
 
 ## 2. Access is a course requirement
 
@@ -27,39 +29,31 @@ Plan every lesson and assessment for three access workflows:
 - **Screen reader and braille:** page structure, control names, field labels, errors, status messages, code, and output are understandable in speech and/or braille.
 - **Magnification and low vision:** text can be enlarged; ordinary content reflows; controls and labels do not overlap or disappear; contrast and focus visibility remain useful.
 
-Do not assume a tool is accessible because it produces text or because one screen reader/browser combination works. Test the editor, AI interface, runtime, terminal, file dialogs, and documentation as separate parts of the workflow.
+Do not assume a tool is accessible because it produces text or because one screen reader/browser combination works. Test the editor, AI interface, runtime, terminal, file dialogs, browser, and documentation as separate parts of the workflow.
 
 ## 3. Select and test the programming environment
 
 Start with the [Programming Environment: Selection, Setup, and Accessibility Validation](environment-selection-and-setup.md) guide. It identifies a candidate VS Code and Python setup, explains the separate components, and provides a validation matrix and test record.
 
-Do not treat the candidate as a supported classroom configuration until the complete workflow has been tested with the student's actual access technology. Include:
+Do not treat the candidate as a supported classroom configuration until the complete workflow has been tested with the student's actual access technology. Include creating, editing, saving, running, reading output, debugging, and rerunning. Test braille displays and magnification using the student's normal settings. Do not require students to change their established access method to match the teacher's device.
 
-- Creating and naming a file.
-- Editing code and navigating lines.
-- Saving, reopening, and organizing files.
-- Running code and finding output.
-- Finding errors and returning to the relevant line.
-- Using menus, dialogs, terminal panels, and settings.
-- Reading code punctuation, indentation, and longer lines.
-- Zooming and navigating at magnified settings.
-- Completing the same task with the student's normal braille display, if used.
+## 4. Use a continuous first project
 
-A text-based editor and command-line workflow may be appropriate for some students, but do not assume it is automatically accessible. The student's preferred setup and the tested workflow determine suitability. Do not require students to change screen readers, braille settings, or magnification tools to match the teacher's device.
+Use the [Accessible Assignment Tracker](projects/assignment-tracker/README.md) as the first cross-lesson programming project. It connects problem definition, requirements, Python basics, functions, testing, debugging, accessibility checks, and final explanation. It includes a starter scaffold, reference implementation, test plan, and automated tests. Students should attempt milestones before consulting reference code. Use fictional data.
 
-## 4. Use a continuous project
+## 5. Teach the optional extension
 
-Use the [Accessible Assignment Tracker](projects/assignment-tracker/README.md) as the first cross-lesson programming project. It connects the lessons into a sequence of small deliverables: problem statement, requirements, first script, input and data, functions, testing, debugging, accessibility checks, and final explanation.
+The [Python extension lessons](19-python-collections-and-data.md) and [20](20-python-errors-modules-and-tests.md) introduce lists, dictionaries, loops over collections, exceptions, focused functions, modules, and unit tests. Have students trace examples line by line, predict output, then run the code. Students should be able to explain the difference between an exception and an incorrect result.
 
-The project includes a starter scaffold, a complete reference implementation, a test plan, and automated unit tests. Students should attempt the milestones before consulting the reference code. Use fictional data.
+The [Accessible Reading Log Form](projects/accessible-reading-form/README.md) applies requirements, validation, and testing to a browser interface. It uses semantic HTML and native controls. Students should run its functional test plan and then manually test keyboard access, screen-reader/braille output, and magnification/reflow in the target browser. Automated source checks do not certify accessibility.
 
-## 5. Use the consistent lesson format
+## 6. Use the consistent lesson format
 
 Each student lesson contains learning objectives, a core idea, a demonstration, an LLM collaboration prompt, independent practice, an access-technology review, evidence to save, a knowledge check, and reflection.
 
-The format keeps the learning objective explicit and requires evidence rather than repetition of an AI-generated claim. Students should distinguish what the LLM suggested, what they changed, what they tested, and what remains unknown.
+Students should distinguish what the LLM suggested, what they changed, what they tested, and what remains unknown.
 
-## 6. Scaffold by age and experience
+## 7. Scaffold by age and experience
 
 For grades 6–8, use shorter prompts, concrete examples, small programs, guided debugging, and teacher-provided test cases. Focus on explaining behavior and making one change at a time.
 
@@ -67,7 +61,7 @@ For grades 9–12, expect more independent requirements, edge cases, test design
 
 Keep accessibility requirements in both pathways. Adjust pacing and program complexity, not whether students receive keyboard, screen-reader, or magnification access.
 
-## 7. Teach responsible LLM use
+## 8. Teach responsible LLM use
 
 - Use only school-approved tools and respect age and account requirements.
 - Use fictional data; do not submit credentials, API keys, student records, accommodation documents, or personal information.
@@ -80,38 +74,20 @@ Keep accessibility requirements in both pathways. Adjust pacing and program comp
 
 Access technology such as a screen reader, braille display, magnifier, OCR, or dictation should not be treated as suspicious or as evidence of AI authorship. Assess the skill the task is intended to measure.
 
-## 8. Assessment
+## 9. Assessment
 
-Assess both program behavior and student understanding.
+Use the [Project Assessment Rubric and Student Portfolio](assessment-rubric-and-portfolio.md) as a starting point. Assess both program behavior and student understanding.
 
-| Dimension | Evidence |
-|---|---|
-| Problem definition | Clear user need and requirements |
-| Programming | Student can explain and modify the code |
-| Functional testing | Test cases, expected outcomes, and actual results |
-| Debugging | Reproducible error, reasoned fix, and retest |
-| Keyboard access | Complete task using keyboard only |
-| Screen-reader access | Controls, errors, and results are meaningful in speech/braille |
-| Magnification | Text, focus, and controls remain usable at enlarged settings |
-| AI partnership | Prompts, review decisions, and student contribution are documented |
-| Reflection | Limits, untested configurations, and next steps are explained |
+Do not grade typing speed, navigation speed, use of a particular screen reader, or disclosure of disability-related information. Do not penalize a student because an external service has an access barrier; provide an equivalent route that preserves the learning objective. A blocked access test should trigger support and an alternative route, not an automatic low score.
 
-Do not grade typing speed, navigation speed, use of a particular screen reader, or disclosure of disability-related information. Do not penalize a student because an external service has an access barrier; provide an equivalent route that preserves the learning objective.
+## 10. Capstone expectations
 
-## 9. Capstone expectations
+A suitable project is small and text-first: the assignment tracker, reading log, practice log, or another student-selected tool. Require a project brief; readable source code; a prompt/work log; functional tests; keyboard, screen-reader, and magnification test records; a student explanation; and known limitations.
 
-A suitable project is small and text-first: the assignment tracker, a reading list, a practice log, or another student-selected tool. Require a project brief; readable source code; a prompt/work log; functional tests; keyboard, screen-reader, and magnification test records; a student explanation; and known limitations.
-
-A small program that the student can explain and test is stronger evidence of learning than a large generated application the student cannot explain.
-
-## 10. Respond to access barriers
+## 11. Respond to access barriers
 
 When a student reports a barrier, stop the blocked activity, record the environment and reproducible steps, and provide an equivalent route. Do not require the student to troubleshoot an inaccessible product as the price of participating. Use the [When a Coding or AI Tool Is Not Accessible](accessible-learning-alternatives.md) guidance and report the issue through an approved channel.
 
-## 11. Next curriculum development priorities
-
-After the environment and first continuous project have been validated with students, follow the [Curriculum Development Roadmap](future-development-roadmap.md). The highest-value next units are deeper Python foundations, accessible web programming, Git/GitHub workflows, and teacher/student assessment supports.
-
 ## 12. Release and classroom review
 
-Use the [Accessibility Testing Playbook](accessibility-testing-playbook.md) and [Accessibility and Release Checklist](accessibility-and-release-checklist.md). Record configurations actually tested. A successful build or automated scan is not proof that a student can complete a task. Avoid claims of universal accessibility or formal conformance without a suitable evaluation.
+Use the [Accessibility Testing Playbook](accessibility-testing-playbook.md) and [Accessibility and Release Checklist](accessibility-and-release-checklist.md). Record configurations actually tested. A successful build, source-level test, or automated scan is not proof that a student can complete a task. Avoid claims of universal accessibility or formal conformance without a suitable evaluation.
