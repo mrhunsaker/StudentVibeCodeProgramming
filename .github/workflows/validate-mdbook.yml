@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - "my-book/**"
+      - "scripts/**"
       - ".github/workflows/validate-mdbook.yml"
   workflow_dispatch:
 
@@ -17,6 +18,9 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+
+      - name: Run curriculum structure, link, and admonition checks
+        run: python scripts/validate_curriculum.py
 
       - name: Run assignment tracker unit tests
         working-directory: my-book/src/projects/assignment-tracker
