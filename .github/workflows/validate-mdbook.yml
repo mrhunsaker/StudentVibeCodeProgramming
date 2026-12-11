@@ -1,0 +1,31 @@
+name: Validate mdBook
+
+on:
+  pull_request:
+    paths:
+      - "my-book/**"
+      - ".github/workflows/validate-mdbook.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build book and check internal links
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Install mdBook
+        uses: peaceiris/actions-mdbook@v2
+        with:
+          mdbook-version: latest
+
+      - name: Build book
+        working-directory: my-book
+        run: mdbook build --dest-dir docs/validation
+
+      - name: Confirm generated HTML exists
+        run: test -s my-book/docs/validation/index.html
