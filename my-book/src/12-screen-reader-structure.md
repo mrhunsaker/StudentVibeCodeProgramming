@@ -18,8 +18,9 @@ In a web form, connect visible label text to its input. Use a real heading for t
 
 **Example code**
 
-```python
-<label for="task-name">Task name</label>\n<input id="task-name" name="task-name" type="text">
+```html
+<label for="task-name">Task name</label>
+<input id="task-name" name="task-name" type="text">
 ```
 
 ## Work with an LLM

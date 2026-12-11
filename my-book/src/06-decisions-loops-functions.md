@@ -19,7 +19,11 @@ A simple decision can respond differently to different values. Read the conditio
 **Example code**
 
 ```python
-minutes = 20\nif minutes >= 15:\n    print("Practice goal reached")\nelse:\n    print("Keep going")
+minutes = 20
+if minutes >= 15:
+    print("Practice goal reached")
+else:
+    print("Keep going")
 ```
 
 ## Work with an LLM

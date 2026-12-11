@@ -19,7 +19,8 @@ The example stores a student's chosen activity and displays a message. The varia
 **Example code**
 
 ```python
-activity = input("What would you like to practice? ")\nprint("You chose: " + activity)
+activity = input("What would you like to practice? ")
+print("You chose: " + activity)
 ```
 
 ## Work with an LLM
