@@ -104,7 +104,7 @@ def check_admonitions(path, text, errors):
             errors.append(
                 f"{path.relative_to(ROOT)}: {count} admonitions may be excessive; review for necessity"
             )
-        if "## Save as evidence" not in text:
+        if not any(section in text for section in ("## Save as evidence", "## Independent practice and submission")):
             errors.append(
                 f"{path.relative_to(ROOT)}: lesson is missing its student evidence-saving step"
             )
