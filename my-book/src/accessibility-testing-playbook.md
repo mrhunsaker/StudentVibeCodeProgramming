@@ -4,6 +4,9 @@
 
 Test a program as a complete user task. This playbook focuses on keyboard operation, screen-reader access (speech and/or braille), and screen magnification/low vision. Automated checks can help find some problems, but they do not replace manual testing with the intended access methods.
 
+> [!IMPORTANT]
+> A pass applies only to the task and configuration actually tested. Do not generalize a result from one browser, operating system, screen reader, braille display, or magnifier to another setup.
+
 ## Prepare a repeatable test
 
 Choose one user task, such as adding and reviewing an assignment. Start before the user opens the program and continue until the task is complete. Record expected and actual behavior.
@@ -55,7 +58,8 @@ Record unlabeled controls, misleading announcements, missing headings, confusing
 6. Check contrast and ensure errors, selection, and status are not communicated by color alone.
 7. Verify that the student can keep their place while moving around the magnified viewport.
 
-A 200% check is useful but does not by itself demonstrate conformance to an accessibility standard. Record the actual viewport, scaling, and display settings tested.
+> [!NOTE]
+> A 200% zoom check is a useful classroom probe, not a complete WCAG conformance test. Record the actual viewport, scaling, and display settings tested; do not treat this single check as proof of conformance.
 
 ## Test report template
 
