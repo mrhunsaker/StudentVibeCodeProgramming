@@ -1,4 +1,4 @@
-name: Validate mdBook
+name: Validate mdBook and student project
 
 on:
   pull_request:
@@ -12,11 +12,15 @@ permissions:
 
 jobs:
   build:
-    name: Build book and check internal links
+    name: Build book and test assignment tracker
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+
+      - name: Run assignment tracker unit tests
+        working-directory: my-book/src/projects/assignment-tracker
+        run: python -m unittest discover -s tests -v
 
       - name: Install mdBook
         uses: peaceiris/actions-mdbook@v2

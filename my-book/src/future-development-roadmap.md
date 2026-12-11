@@ -2,52 +2,35 @@
 
 ## Purpose
 
-The first 18 lessons establish a coherent pathway from plain-language prompting to accessible AI-assisted programming. The next phase should turn that pathway into a classroom-ready learning experience with tested tools, reusable starter projects, and clear evidence of student progress.
+The course now includes the initial foundations of the first two development priorities: a documented programming-environment candidate and a continuous assignment-tracker project. These are useful starting materials, not completed accessibility validation. The next step is to test the toolchain and project with students using their real devices and access technologies.
 
-The recommendations below are prioritized by immediate classroom value. They are proposals for the next development cycle, not claims that the work is already complete.
+The recommendations below remain prioritized by classroom value.
 
-## Priority 1 — Select and document a tested student programming environment
+## Priority 1 — Validate and document the student programming environment
 
-This is the most important next step. Students cannot practice independently if the editor, runtime, file dialog, terminal, AI interface, or help materials are inaccessible.
+The [Programming Environment guide](environment-selection-and-setup.md) proposes desktop VS Code with a separately installed Python interpreter and Microsoft Python extension. Its official accessibility documentation makes it a reasonable candidate for validation: it describes keyboard-only navigation, zoom, high contrast, and screen-reader testing on common platforms.
 
-Create an environment guide for the configurations the course will actually support. Include:
+The course team still needs to run the full create-save-run-debug workflow with the actual supported student configurations. Include screen-reader and braille combinations, magnification settings, and local school restrictions. Record specific software versions, test steps, results, barriers, workarounds, and retest dates.
 
-- Operating system, device type, browser/editor, runtime, and software versions.
-- Screen-reader/browser/editor combinations tested, including JAWS, NVDA, and VoiceOver where available.
-- Braille display configurations used in the tests.
-- Magnification, text-size, contrast, focus, and zoom settings used.
-- Keyboard steps for creating, saving, running, editing, and debugging a file.
-- Known barriers, workarounds, and an equivalent route.
-- Date of test and the person or team who performed it.
+**Next deliverable:** a completed, student-informed support matrix. Do not label a setup supported until its actual tasks have passed with the intended access method.
 
-Do not select a tool based solely on popularity, price, or a sighted teacher's experience. Involve blind and low-vision students and educators in the selection and evaluation. Re-test after material software updates.
+## Priority 2 — Validate and extend the continuous assignment-tracker project
 
-**Deliverable:** an environment support matrix and one step-by-step setup guide for each supported configuration.
+The [Accessible Assignment Tracker](projects/assignment-tracker/README.md) connects the first 18 lessons. It includes a student scaffold, reference implementation, functional test plan, and automated tests.
 
-## Priority 2 — Build a complete worked project that grows with the lessons
+The next improvement is to teach and test the project with students:
 
-The course would become more practical if students followed one small project across multiple lessons instead of treating every exercise as unrelated.
+- Can students create and run it with their approved editor/runtime?
+- Can they understand and change the code?
+- Are the prompts, terminal output, errors, and saved files usable with their access methods?
+- Do the milestones fit the class time and grade range?
+- Which instructions or code explanations need a clearer accessible alternative?
 
-A good candidate is a text-first assignment tracker or reading list:
+**Next deliverable:** student-reviewed lesson materials, sample student work, and a teacher pacing guide.
 
-1. Start with a plain-language problem statement.
-2. Write essential features and access requirements.
-3. Build a console-based first version.
-4. Add validation and error handling.
-5. Create test cases and debug failures.
-6. Add file-based saving and reopening.
-7. Test the workflow with keyboard, screen reader/braille, and magnification.
-8. Optionally build an accessible web interface after the underlying logic is understood.
+## Priority 3 — Expand programming foundations
 
-Provide a completed reference version, a starter version with gaps, and a deliberately flawed version for debugging. Every file should be plain text, clearly named, and usable with the supported editor.
-
-**Deliverable:** a teacher guide, student starter files, reference solution, test cases, and an accessible demonstration transcript.
-
-## Priority 3 — Expand programming foundations beyond the first examples
-
-The current sequence introduces variables, input, conditionals, loops, and functions. Students will need more structured practice to move from examples to independent programs.
-
-Add short modules and exercises for:
+Add short units and exercises for:
 
 - Strings, integers, decimals, booleans, and type conversion.
 - Lists and dictionaries.
@@ -56,111 +39,63 @@ Add short modules and exercises for:
 - Input validation and exception handling.
 - Reading and writing local files.
 - Organizing code into modules.
-- Simple unit tests and test-driven changes.
+- Automated unit tests and test-driven changes.
 
-Each topic should include a text-first example, a prompt for an LLM explanation, a small independent change, and expected test results. Avoid adding advanced concepts before students can explain and modify the earlier ones.
+Each topic should include a text-first example, an LLM explanation prompt, a small independent change, and expected test results.
 
-**Deliverable:** a second programming unit with worked examples and progressively less scaffolding.
+**Next deliverable:** a second programming unit with worked examples and progressively less scaffolding.
 
-## Priority 4 — Add accessible web programming as a practical application
+## Priority 4 — Add accessible web programming
 
-Students should eventually apply their programming skills to an interface other people can use. Web programming is a useful next pathway because semantic HTML gives students concrete ways to express headings, labels, form controls, buttons, and status information.
+Build dedicated activities for semantic HTML, forms, labels, validation, status feedback, keyboard interaction, focus management, screen-reader output, responsive layout, magnification, and text alternatives for complex visual content.
 
-Build dedicated activities for:
+Teach the difference between an interface that looks accessible and one that can be operated and understood. Avoid treating a single ARIA attribute or an LLM checklist as proof of accessibility.
 
-- Semantic HTML and page structure.
-- Form labels, instructions, and validation messages.
-- Keyboard interaction and focus management.
-- Screen-reader names, roles, states, and status feedback.
-- Responsive layouts, reflow, text resizing, and focus visibility.
-- Accessible tables and text alternatives for charts or other complex content.
-- Testing with the supported browsers and assistive technologies.
-
-Teach the difference between a page that looks accessible and one that can be operated and understood. Avoid treating a single ARIA attribute or an LLM-generated checklist as proof of accessibility.
-
-**Deliverable:** an accessible form project with keyboard, screen-reader, and magnification acceptance tests.
+**Next deliverable:** an accessible form project with keyboard, screen-reader, and magnification acceptance tests.
 
 ## Priority 5 — Teach practical developer workflow and version control
 
-Once students can edit and test a small program, introduce the tools used to manage changes and collaborate:
+Introduce meaningful saves, Git commits, change summaries/diffs, branches, issue reports, pull requests, and accessible project documentation. Provide tested keyboard and screen-reader workflows for each supported Git interface.
 
-- Save meaningful versions of a project.
-- Use Git commits to record a working change.
-- Read a change summary or diff.
-- Create and respond to a small issue.
-- Use a branch for an experiment.
-- Review a pull request or change proposal.
-- Write a README with setup, run, test, and accessibility instructions.
-
-Provide keyboard and screen-reader workflows for each supported Git interface. Students should never be required to use a visual-only contribution workflow.
-
-**Deliverable:** a short Git and GitHub lab using a sample repository and accessible text instructions.
+**Next deliverable:** a Git/GitHub lab using a sample repository and accessible text instructions.
 
 ## Priority 6 — Add reusable classroom supports and assessment
 
-To reduce teacher preparation and make progress observable, add:
+Add a lesson pacing guide, answer keys, sample responses, accessible worksheets, a project rubric, pre-course and post-course skills checks, a student portfolio template, and a troubleshooting guide for common editor/runtime/accessibility barriers.
 
-- A lesson pacing guide with suggested class periods and shorter-session alternatives.
-- A glossary with code examples and speech-friendly explanations.
-- Printable or downloadable plain-text student worksheets.
-- An answer key and sample responses for each knowledge check.
-- A project rubric with separate functional, programming, and accessibility dimensions.
-- A pre-course and post-course skills check.
-- A student project portfolio template.
-- A troubleshooting guide for common editor, runtime, screen-reader, and magnification barriers.
+Assess problem solving, code understanding, testing, debugging, and access outcomes—not speed, typing method, or use of one assistive-technology product.
 
-Assessment should measure problem solving, code understanding, testing, debugging, and access outcomes—not speed, typing method, or use of a particular assistive-technology product.
-
-**Deliverable:** teacher packet, student portfolio template, and rubric with annotated examples.
+**Next deliverable:** a teacher packet, student portfolio template, and rubric with annotated examples.
 
 ## Priority 7 — Make projects relevant to students' everyday lives
 
-Invite students to suggest problems that matter to them. Candidate project themes include study planning, reading lists, practice logs, accessible club or activity information, personal collections, and classroom tools.
+Invite students to suggest problems that matter to them. Candidate themes include study planning, reading lists, practice logs, club/activity information, personal collections, and classroom tools. Keep the first version small and use fictional data or non-sensitive local data.
 
-For each project:
-
-1. Ask students to identify the user and task.
-2. Keep the first version small.
-3. Use fictional data or locally stored non-sensitive information.
-4. Require keyboard, screen-reader, and magnification tests.
-5. Let students explain which features they selected and which they deliberately left out.
-
-Do not make students disclose disability-related information or build projects based on private educational or medical records.
-
-**Deliverable:** a student-selected project bank with accessible starter requirements and test ideas.
+**Next deliverable:** a student-selected project bank with accessible starter requirements and test ideas.
 
 ## Priority 8 — Establish a student co-design and review cycle
 
-Students who use screen readers, braille displays, and magnification should have meaningful opportunities to shape examples and test materials. Their role should be voluntary, supported, and appropriately recognized.
+Students who use screen readers, braille displays, and magnification should have meaningful opportunities to shape examples and test materials. Participation should be voluntary, supported, and appropriately recognized.
 
-Use a simple feedback cycle:
+Use the cycle: review materials, complete a task with the student's normal setup, record barriers, revise, retest, and publish the configurations actually evaluated. Do not make individual students responsible for certifying the curriculum or fixing third-party tools.
 
-- Review the lesson and starter files.
-- Complete the task with the student's normal setup.
-- Record barriers and confusing instructions.
-- Revise the materials.
-- Retest the same task.
-- Publish the tested configurations and known limits.
-
-Do not make individual students responsible for certifying the curriculum or repairing inaccessible third-party tools.
-
-**Deliverable:** a student feedback protocol and a documented issue-to-fix record.
+**Next deliverable:** a student feedback protocol and a documented issue-to-fix record.
 
 ## Suggested sequence for the next release
 
-| Order | Development item | Why it comes first |
+| Order | Development item | Why it comes next |
 |---|---|---|
-| 1 | Tested environment and setup guides | Makes the current lessons executable in real classrooms |
-| 2 | Complete assignment tracker or reading-list project | Connects lessons into one meaningful build |
-| 3 | Deeper Python practice | Supports independent programming rather than prompt-only code generation |
-| 4 | Accessible web interface unit | Lets students apply access principles to a real interface |
+| 1 | Hands-on test of candidate environment | Establishes whether students can actually run the lessons |
+| 2 | Student pilot of assignment tracker | Confirms that the continuous project is understandable and executable |
+| 3 | Deeper Python foundations | Builds independence beyond prompt-driven code generation |
+| 4 | Accessible web interface unit | Applies access principles to software other people can use |
 | 5 | Git/GitHub workflow | Builds collaboration and project ownership |
-| 6 | Teacher packet, sample work, and assessment | Improves consistent classroom delivery |
-| 7 | Student-selected project bank and co-design cycle | Keeps the course relevant and responsive |
+| 6 | Teacher packet and assessment | Improves consistent classroom delivery |
+| 7 | Student-selected projects and co-design | Keeps the course relevant and responsive |
 
-## Definition of a classroom-ready expansion
+## Definition of a classroom-ready unit
 
-A new unit should not be considered complete until it has:
+A new unit is not complete until it has:
 
 - A clear learning objective and student deliverable.
 - A worked example and independent practice.
@@ -168,7 +103,7 @@ A new unit should not be considered complete until it has:
 - Expected test cases and results.
 - Keyboard, screen-reader/braille, and magnification procedures.
 - An environment record showing what was actually tested.
-- A teacher note and an equivalent route for known barriers.
+- A teacher note and equivalent route for known barriers.
 - Student review feedback where feasible.
 
-The best next investment is not more topics alone. It is making the existing topics executable with a verified toolchain and a project that students can build, understand, and use.
+The highest-value next investment is not simply adding more topics. It is making the current topics executable with a verified toolchain and projects students can understand, test, and extend.
