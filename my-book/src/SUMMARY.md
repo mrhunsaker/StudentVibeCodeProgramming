@@ -43,12 +43,20 @@
 
 - [Lesson 18: Capstone — Build and Explain an Accessible Program](18-accessible-programming-capstone.md)
 
+# Extension Unit — Deeper Python and Accessible Web Programming
+
+- [Lesson 19: Work with Collections of Data](19-python-collections-and-data.md)
+- [Lesson 20: Handle Errors, Organize Code, and Test Changes](20-python-errors-modules-and-tests.md)
+- [Project: Accessible Reading Log Form](projects/accessible-reading-form/README.md)
+- [Reading Log Form Test Plan](projects/accessible-reading-form/TEST_PLAN.md)
+
 # Teaching and accessibility resources
 
 - [Accessibility Testing Playbook](accessibility-testing-playbook.md)
 - [Keyboard, Screen Reader, and Magnification Labs](assistive-technology-labs.md)
 - [When a Coding or AI Tool Is Not Accessible](accessible-learning-alternatives.md)
 - [Accessibility and Release Checklist](accessibility-and-release-checklist.md)
+- [Project Assessment Rubric and Student Portfolio](assessment-rubric-and-portfolio.md)
 - [Teacher Implementation Guide](teacher-implementation-guide.md)
 - [Curriculum Development Roadmap](future-development-roadmap.md)
 - [Glossary and Further Learning](references.md)
