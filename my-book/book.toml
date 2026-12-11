@@ -13,6 +13,7 @@ additional-css = ["custom.css"]
 edit-url-template = "https://github.com/mrhunsaker/StudentVibeCodeProgramming/edit/main/my-book/{path}"
 smart-punctuation = true
 sidebar-header-nav = true
+admonitions = true
 site-url = "/StudentVibeCodeProgramming/"
 
 [build]

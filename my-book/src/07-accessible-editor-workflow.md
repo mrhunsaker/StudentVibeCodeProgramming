@@ -4,42 +4,63 @@
 
 ## Learning objectives
 
-- Identify the editor, file, run command, and output area.
-- Save and reopen a program.
-- Describe a repeatable keyboard-first run workflow.
+- Identify the editor, source file, Python interpreter, run command, and output area.
+- Save, close, reopen, and run a program.
+- Create a repeatable keyboard-first workflow.
+- Record the access configuration used to test the workflow.
 
 ## Core idea
 
-Programming involves moving among a code editor, a way to run the program, and its output. Controls differ by environment, so learn the keyboard and assistive-technology workflow for the environment your teacher approves.
+A programming environment is more than the code editor. A complete workflow includes the place where code is written, the file system used to save it, the program or interpreter that runs it, and the place where output and errors appear.
 
-## Demonstration
+Different editors and operating systems use different controls and shortcuts. Never assume a shortcut or menu is the same across environments.
 
-Ask the teacher to demonstrate the chosen environment using a short file. Identify how to create a file, move to the editor, save, run, read output, and return to the editor. Write down the actual key commands rather than assuming shortcuts are universal.
+> [!WARNING]
+> Do not install an editor extension, download a program, run a terminal command, or change a security setting just because an LLM suggests it. Check with your teacher and use the school's approved software and instructions.
+
+## Demonstration: Map the workflow
+
+With the teacher, demonstrate one short file. Identify each step:
+
+1. Open the approved editor.
+2. Create a new file.
+3. Enter a short program.
+4. Save the file in the correct folder.
+5. Run the program using the approved method.
+6. Locate and read the output.
+7. Return to the editor, make one change, save, and run again.
+8. Find an error message and return to the relevant code line.
+
+Record the exact menu names or keyboard commands used in the environment. Do not copy shortcuts from a different editor.
 
 ## Work with an LLM
 
-Use an approved tool and fictional or non-sensitive information. The prompt below is a starting point; revise it to match your own requirements.
+> I use [approved editor and version] on [operating system] with [screen reader, braille display, or magnification]. Help me make a keyboard-first checklist to create, save, run, and reopen a Python file. Do not guess keyboard shortcuts. Mark any instruction that must be checked against current product documentation. Include a fallback if a menu, dialog, editor pane, or output pane is not accessible.
 
-> I use [name the approved editor and operating system] with [screen reader or magnification setup]. Help me make a keyboard-first checklist to create, save, run, and reopen a Python file. Do not guess shortcuts. Mark commands that must be verified against current documentation, and include a fallback when a command is unavailable.
-
-After the response, ask: What did the model assume? What can I verify? What should I change? Do not paste confidential information, credentials, API keys, or another person's data into an AI tool.
+Compare the instructions with the teacher's verified workflow. Correct anything that does not match your environment.
 
 ## Independent practice
 
-Use the approved setup to create, save, close, reopen, and run your Lesson 4 or Lesson 5 program. Record the steps that worked. Ask a teacher or experienced user to help verify environment-specific commands.
+Create a small program, save it, close the editor, reopen the same file, run it, and make one change. Then locate the output and explain which file you ran.
+
+Complete the workflow without relying on a classmate to operate the computer for you. A learning partner can explain a step, but you should perform the steps using your own access method.
 
 ## Access-tech review
 
-Test file dialogs, menus, editor, run control, terminal, and error output by keyboard. Verify that file names, editor focus, line numbers, output, and errors are available to the screen reader. Test zoom, cursor tracking, focus visibility, and reflow across the editor and terminal.
+- **Keyboard:** test file creation, save dialogs, menus, editor navigation, run command, terminal/output area, and error recovery without a mouse.
+- **Screen reader or braille:** verify the current file name, editor focus, line numbers, code punctuation, output, and errors. Confirm you can return from output to the relevant code.
+- **Magnification:** test zoom, cursor tracking, visible focus, contrast, and movement between editor and output. Confirm that controls do not disappear outside the magnified viewport.
 
-For this lesson, record the device, operating system, browser or editor, screen reader or magnifier, and relevant settings used. Mark a check as **not tested** when you did not run it; do not report an assumption as a pass.
+## Save as evidence
 
-## Knowledge check
+Create a workflow record with the editor and version, operating system, access technology, steps completed, shortcuts verified, and any barrier. Mark unavailable configurations as not tested.
 
-1. What is one idea from this lesson that you can explain in your own words?
-2. What did you ask the LLM to do, and what did you decide for yourself?
-3. What evidence shows that the result worked—or what still needs testing?
+## Check your understanding
+
+1. What is the difference between the code editor and the program that runs the code?
+2. Why should you verify shortcuts for the editor you actually use?
+3. What should you record when one step is inaccessible?
 
 ## Reflection
 
-What is one thing you understand better now, and what is one next step you can complete without asking the LLM to do all the work?
+Which part of the programming workflow would you like to make more efficient or independent?

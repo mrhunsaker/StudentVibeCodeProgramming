@@ -10,14 +10,9 @@ The course starts with a small problem solved through everyday-language prompts 
 
 The mdBook source is in [my-book/src](my-book/src/). Navigation is in [SUMMARY.md](my-book/src/SUMMARY.md), and the book configuration is [book.toml](my-book/book.toml).
 
-The six parts contain 18 lessons:
+The six parts contain 18 lessons: problem solving and prompting; Python basics; accessibility foundations; accessibility remediation and design; technical prompts and AI pair-programming; and an independent capstone.
 
-1. **From an idea to a working solution:** describe a problem, prompt in plain language, and evaluate LLM output.
-2. **Build your first small program:** learn Python fundamentals, use an editor, run and test code, and debug.
-3. **Make software accessible:** understand and test keyboard access, screen-reader structure, and magnification.
-4. **Fix accessibility in an existing program:** identify and remediate barriers.
-5. **Become an AI programming partner:** write technical requirements and use an LLM iteratively for coding, tests, debugging, refactoring, and documentation.
-6. **Independent accessible programming project:** plan, build, test, explain, and document a small program.
+Each lesson includes learning objectives, a concept explanation, a demonstration, an LLM collaboration prompt, independent practice, an access-technology review, evidence to save, a knowledge check, and reflection. The lessons use mdBook's native admonitions for important notes, tips, warnings, and cautions.
 
 ## Accessibility approach
 
@@ -28,10 +23,6 @@ The six parts contain 18 lessons:
 - Code and error messages are explained in manageable, linear text.
 - Students are not graded on typing speed, navigation speed, or use of one specific assistive-technology product.
 - External AI tools and coding environments must be tested separately; this repository does not claim every external service is accessible.
-
-## Lesson format
-
-Each lesson includes learning objectives, a concept explanation, a demonstration, an LLM collaboration prompt, independent practice, an access-technology review, a knowledge check, and reflection.
 
 ## Build and preview
 
@@ -44,6 +35,10 @@ mdbook serve
 ```
 
 The generated site is written to `my-book/docs`. GitHub Pages is configured for this repository's site path.
+
+## Next development priorities
+
+The [Curriculum Development Roadmap](my-book/src/future-development-roadmap.md) prioritizes a tested programming environment, a complete worked project, deeper Python practice, accessible web programming, version control, teacher supports, student-selected projects, and student co-design.
 
 ## Teaching and safety
 

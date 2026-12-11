@@ -29,6 +29,9 @@ Plan every lesson and assessment for three access workflows:
 
 Do not assume a tool is accessible because it produces text or because one screen reader/browser combination works. Test the editor, AI interface, runtime, terminal, file dialogs, and documentation as separate parts of the workflow.
 
+> [!IMPORTANT]
+> Choose the programming environment with the student, and test it with the student's actual access configuration before making it the required class environment. Do not make a blind or low-vision student responsible for proving the teacher's chosen software is accessible.
+
 ## 3. Select and test the programming environment
 
 Before students use an environment, test the complete create-save-run-debug workflow with the actual student access technology. Include:
@@ -44,19 +47,21 @@ Before students use an environment, test the complete create-save-run-debug work
 
 A text-based editor and command-line workflow may be appropriate for some students, but do not assume it is automatically accessible. The student's preferred setup and the tested workflow determine suitability. Do not require students to change screen readers, braille settings, or magnification tools to match the teacher's device.
 
+Create a small environment record before teaching: software name/version, operating system, browser/editor, screen reader or magnifier, tested tasks, known barriers, and a fallback route. Update it when software changes.
+
 ## 4. Use the consistent lesson format
 
-Each student lesson contains learning objectives, a core idea, a demonstration, an LLM collaboration prompt, independent practice, an access-technology review, a knowledge check, and reflection.
+Each student lesson contains learning objectives, a core idea, a demonstration, an LLM collaboration prompt, independent practice, an access-technology review, evidence to save, a knowledge check, and reflection.
 
-The lesson format keeps the learning objective explicit and requires evidence rather than repetition of an AI-generated claim. Students should distinguish what the LLM suggested, what they changed, what they tested, and what remains unknown.
+The format keeps the learning objective explicit and requires evidence rather than repetition of an AI-generated claim. Students should distinguish what the LLM suggested, what they changed, what they tested, and what remains unknown.
 
 ## 5. Scaffold by age and experience
 
 For grades 6–8, use shorter prompts, concrete examples, small programs, guided debugging, and teacher-provided test cases. Focus on explaining behavior and making one change at a time.
 
-For grades 9–12, expect more independent requirements, edge cases, test design, code review, accessibility issue reports, and explanations of technical trade-offs. Students can compare multiple implementation strategies and document limitations.
+For grades 9–12, expect more independent requirements, edge cases, test design, code review, accessibility issue reports, and explanations of technical trade-offs. Students can compare implementation strategies and document limitations.
 
-Keep the accessibility requirements in both pathways. Adjust pacing and program complexity, not whether students receive keyboard, screen-reader, or magnification access.
+Keep accessibility requirements in both pathways. Adjust pacing and program complexity, not whether students receive keyboard, screen-reader, or magnification access.
 
 ## 6. Teach responsible LLM use
 
@@ -99,6 +104,10 @@ A small program that the student can explain and test is stronger evidence of le
 
 When a student reports a barrier, stop the blocked activity, record the environment and reproducible steps, and provide an equivalent route. Do not require the student to troubleshoot an inaccessible product as the price of participating. Use the [When a Coding or AI Tool Is Not Accessible](accessible-learning-alternatives.md) guidance and report the issue through an approved channel.
 
-## 10. Release and classroom review
+## 10. Next curriculum development priorities
+
+The current course establishes the progression and core access expectations. To make it more immediately useful in classrooms, build the next materials in the order described in the [Curriculum Development Roadmap](future-development-roadmap.md). The highest-priority work is a tested reference programming environment, accessible setup guides for the environments students actually use, and a complete worked project that students can extend.
+
+## 11. Release and classroom review
 
 Use the [Accessibility Testing Playbook](accessibility-testing-playbook.md) and [Accessibility and Release Checklist](accessibility-and-release-checklist.md). Record configurations actually tested. A successful build or automated scan is not proof that a student can complete a task. Avoid claims of universal accessibility or formal conformance without a suitable evaluation.

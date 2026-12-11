@@ -4,7 +4,7 @@
 
 Use an LLM as a collaborator while you remain responsible for the program. The process is iterative: plan a small change, inspect it, run a test, review the result, and decide what happens next.
 
-This approach aligns with the workflow explored in DeepLearning.AI's course [Pair Programming with a Large Language Model](https://www.deeplearning.ai/courses/pair-programming-llm), including code simplification, test cases, debugging, refactoring, and code explanation/documentation.
+The [DeepLearning.AI course Pair Programming with a Large Language Model](https://www.deeplearning.ai/courses/pair-programming-llm) provides a useful model for using an LLM to simplify code, write tests, debug, refactor, and explain or document code.
 
 ## The seven-step loop
 
@@ -16,22 +16,48 @@ This approach aligns with the workflow explored in DeepLearning.AI's course [Pai
 6. **Review and improve.** Inspect errors, accessibility, readability, and side effects. Refactor only when behavior can be preserved and retested.
 7. **Document.** Record how to run the program, what each important part does, known limitations, and tests performed.
 
-## Prompt pattern
+> [!IMPORTANT]
+> Do not tell the model to continue making changes until it “works” without reviewing each change. Keep the task small and make the model wait for your test results before moving on.
 
-> Act as my pair-programming partner. The task is: [one task]. The existing behavior is: [what currently happens]. The expected behavior is: [what should happen]. First restate the task and ask clarifying questions. Then propose a small plan. Do not write code until I approve the plan. When you do write code, explain each change, identify the file and function, provide tests, and wait for my results before moving to the next task. Keep keyboard, screen-reader, and screen-magnification requirements in scope.
+## Prompt patterns
+
+**Plan before code**
+
+> My goal is [goal]. The current behavior is [current behavior]. The expected behavior is [expected behavior]. Ask clarifying questions, then propose a short plan. Do not write code until I approve the plan.
+
+**Implement a small change**
+
+> Implement only [one change] in [file/function]. Show the minimal code change, explain each part, and identify any assumptions. Do not change unrelated files or behavior.
+
+**Create tests**
+
+> Propose tests for typical, boundary, missing, and invalid input. For each test, state the input/action, expected result, and why the test matters. Do not modify code yet.
+
+**Debug**
+
+> I expected [expected] and observed [actual]. Here is the exact error and smallest relevant code section: [code]. Explain the likely cause, suggest a minimal fix, and give me a retest plan. Do not rewrite the program.
+
+**Refactor**
+
+> Explain what this function does. Suggest one way to make it easier to read while preserving behavior. First identify tests that should pass before and after the refactor. Wait for me to run them.
+
+**Document**
+
+> Write a short explanation of this code for a student who is learning programming. Explain inputs, outputs, important functions, assumptions, how to run it, and tests that have actually been performed. Do not claim that an untested feature works.
 
 ## Accessibility review prompts
 
-**Keyboard:** List each control and action in this workflow. Explain how a keyboard user reaches and operates it. Identify mouse-only behavior, illogical focus movement, and keyboard traps. Give repeatable tests.
+**Keyboard:** List each control and action in this workflow. Explain how a keyboard user reaches and operates it. Identify mouse-only behavior, illogical focus movement, missing visible focus, and keyboard traps. Give repeatable tests.
 
-**Screen reader:** Describe the expected names, roles, states, heading structure, form labels, reading order, errors, and status feedback. Explain how a screen-reader user finds newly displayed results.
+**Screen reader:** Describe the expected names, roles, states, heading structure, form labels, reading order, errors, and status feedback. Explain how a screen-reader user finds newly displayed results. Distinguish design review from actual testing.
 
-**Magnification:** Review text resize, reflow, clipped or overlapping content, focus visibility, contrast, and controls that disappear at high zoom. Give a repeatable test at enlarged settings and a narrow viewport.
+**Magnification:** Review text resize, reflow, clipped or overlapping content, focus visibility, contrast, and controls that disappear at high zoom. Give repeatable tests at enlarged settings and a narrow viewport.
 
-## Review questions before accepting code
+## Code review before accepting a change
 
-- Does the change solve the stated task?
+- Does the change solve the approved task?
 - Can I explain the code in my own words?
+- Did I review every changed file or function?
 - Did I run the tests, or am I relying on the LLM's statement that they pass?
 - Did the change introduce errors or remove working behavior?
 - Can a keyboard user complete the task?
