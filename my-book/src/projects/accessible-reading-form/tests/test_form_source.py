@@ -25,10 +25,13 @@ class ReadingFormSourceTests(unittest.TestCase):
             self.assertIn(f'for="{control_id}"', self.html)
             self.assertIn(f'id="{control_id}"', self.html)
 
-    def test_status_and_error_targets_exist(self):
-        self.assertIn('id="form-status" role="status"', self.html)
-        self.assertIn('id="title-error"', self.html)
+    def test_validation_messages_are_associated_with_fields(self):
         self.assertIn('aria-describedby="title-error"', self.html)
+        self.assertIn('aria-describedby="minutes-error"', self.html)
+        self.assertIn('id="title-error"', self.html)
+        self.assertIn('id="minutes-error"', self.html)
+        self.assertIn('id="form-status" role="status"', self.html)
+        self.assertIn('setAttribute("aria-invalid", "true")', self.javascript)
 
     def test_focus_indicator_and_responsive_rule_exist(self):
         css = (PROJECT / "styles.css").read_text(encoding="utf-8")
