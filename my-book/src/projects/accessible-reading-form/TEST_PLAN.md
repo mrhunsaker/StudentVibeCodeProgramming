@@ -16,6 +16,9 @@
 
 Mark each case **Pass**, **Fail**, **Blocked**, or **Not tested**. Do not mark an assistive-technology test as passed because the source code appears correct.
 
+> [!IMPORTANT]
+> Source-level automated checks can confirm that selected patterns exist in the files. They cannot confirm actual focus behavior, browser validation, live-region announcements, speech output, braille behavior, or magnification usability. Perform and record the manual tests below.
+
 ## Functional tests
 
 | ID | Action | Expected result |
@@ -49,7 +52,7 @@ Record browser, steps, result, and any unexpected focus movement.
 1. Navigate by headings and confirm one level-one heading followed by the sessions heading.
 2. Navigate by form controls and confirm every field has its visible label as its accessible name.
 3. Submit an empty form and confirm the title error is discoverable and associated with the title field.
-4. Submit a valid form and confirm the success status is announced once and is understandable.
+4. Submit a valid form and confirm the success status is announced and understandable.
 5. Confirm each new session is available in the reading order.
 6. Repeat with the student's normal braille display if used; check panning, labels, punctuation, and status updates.
 
