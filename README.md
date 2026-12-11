@@ -10,9 +10,16 @@ The course starts with a small problem solved through everyday-language prompts 
 
 The mdBook source is in [my-book/src](my-book/src/). Navigation is in [SUMMARY.md](my-book/src/SUMMARY.md), and the book configuration is [book.toml](my-book/book.toml).
 
-The six parts contain 18 lessons: problem solving and prompting; Python basics; accessibility foundations; accessibility remediation and design; technical prompts and AI pair-programming; and an independent capstone.
+The course contains 18 lessons across six parts: problem solving and prompting; Python basics; accessibility foundations; accessibility remediation; technical prompts and AI pair-programming; and an independent capstone.
 
-Each lesson includes learning objectives, a concept explanation, a demonstration, an LLM collaboration prompt, independent practice, an access-technology review, evidence to save, a knowledge check, and reflection. The lessons use mdBook's native admonitions for important notes, tips, warnings, and cautions.
+## Start with the practical materials
+
+- [Programming Environment: Selection, Setup, and Accessibility Validation](my-book/src/environment-selection-and-setup.md)
+- [Continuous Project: Accessible Assignment Tracker](my-book/src/projects/assignment-tracker/README.md)
+- [Assignment Tracker Test Plan](my-book/src/projects/assignment-tracker/TEST_PLAN.md)
+- [Curriculum Development Roadmap](my-book/src/future-development-roadmap.md)
+
+The environment guide proposes a candidate VS Code/Python setup and clearly distinguishes vendor documentation from actual student testing. The assignment tracker includes starter code, a reference implementation, and automated functional tests.
 
 ## Accessibility approach
 
@@ -35,10 +42,6 @@ mdbook serve
 ```
 
 The generated site is written to `my-book/docs`. GitHub Pages is configured for this repository's site path.
-
-## Next development priorities
-
-The [Curriculum Development Roadmap](my-book/src/future-development-roadmap.md) prioritizes a tested programming environment, a complete worked project, deeper Python practice, accessible web programming, version control, teacher supports, student-selected projects, and student co-design.
 
 ## Teaching and safety
 

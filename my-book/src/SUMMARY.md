@@ -17,6 +17,9 @@
 - [Lesson 7: Work Confidently in an Editor and Run Your Code](07-accessible-editor-workflow.md)
 - [Lesson 8: Test a Program with Examples](08-test-a-program.md)
 - [Lesson 9: Debug with the LLM While Staying in Control](09-debug-with-an-llm.md)
+- [Programming Environment: Selection, Setup, and Accessibility Validation](environment-selection-and-setup.md)
+- [Continuous Project: Accessible Assignment Tracker](projects/assignment-tracker/README.md)
+- [Assignment Tracker Test Plan](projects/assignment-tracker/TEST_PLAN.md)
 
 # Part 3 — Make software accessible
 
