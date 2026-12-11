@@ -27,7 +27,7 @@ Record the editor/version, keyboard commands, focus order, visible focus, and an
 1. Start the student's usual screen reader and open the approved editor.
 2. Identify the editor, current file, line numbers, and output/terminal.
 3. Enter and save the short program.
-4. Review the code line by line. Check whether punctuation, indentation, and quotes are understandable.
+4. Review the code line by line. Check whether punctuation, indentation, quotes, and brackets are understandable.
 5. Run the program and locate the output.
 6. Introduce a small error, run again, and locate the error message and line reference.
 7. Correct the error and confirm that output is now as expected.
@@ -62,13 +62,13 @@ Record display/screen-reader configuration, braille input/output settings when r
 
 Record magnifier/settings, zoom level, reflow behavior, focus visibility, contrast issues, and any loss of context.
 
-## Lab E: Test the program itself
+## Lab E: Test one application task in all three ways
 
-Choose a small sample app or web form. Test one user task in all three ways:
+Choose a small sample app or web form. Test one task, such as adding an item and reading the updated list:
 
-- Keyboard only: can the user reach and operate every action?
-- Screen reader: are controls, errors, and results meaningful in speech/braille?
-- Magnification: can the user read and operate the interface at enlarged settings?
+- **Keyboard only:** Can the user reach and operate every action? Can they recover from an error?
+- **Screen reader or braille:** Are controls, input labels, errors, and results meaningful in speech or braille?
+- **Magnification:** Can the user read and operate the interface at enlarged settings? Can they track focus and avoid hidden controls?
 
 Keep results separate by configuration. A tool may work in one combination and fail in another.
 

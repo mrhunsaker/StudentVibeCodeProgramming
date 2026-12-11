@@ -5,41 +5,66 @@
 ## Learning objectives
 
 - Write an expected result before running a test.
-- Create at least three test cases.
-- Record actual results and decide what to do when they differ.
+- Create typical, boundary, and invalid-input test cases.
+- Record actual results and identify differences.
+- Explain why a successful single example does not prove that a program works.
 
 ## Core idea
 
-A test checks whether a program behaves as expected for a known input. Testing should include ordinary cases, boundary cases, and invalid input—not just the one example that happened to work.
+A test case is a planned input or action and the result you expect. Testing checks whether a program behaves as intended. A program that works for one example may still fail with an empty value, an unusual value, or incorrect input.
 
-## Demonstration
+Think about tests before asking the LLM to change the code. That gives you a way to tell whether the change improved the program.
 
-For a program that asks for a number of practice minutes, test an ordinary value such as 20, a boundary value such as 0, and invalid text such as `hello`. Decide what the program should do in each case before running it.
+## Demonstration: Test a practice-minute input
+
+Suppose a program asks for a number of practice minutes. Plan tests before running it:
+
+- **Typical input:** `20`. Expected: the program accepts the number.
+- **Boundary input:** `0`. Expected: the program responds according to the rule you chose for zero.
+- **Invalid input:** `hello`. Expected: the program gives a clear message instead of crashing.
+- **Negative input:** `-5`. Expected: the program rejects a value that does not make sense for the task.
+- **Empty input:** press Enter without typing. Expected: the program asks for a valid value or explains what is missing.
+
+Be specific about what a correct result means. “It works” is not a test result.
+
+> [!TIP]
+> Test an ordinary case, an edge or boundary case, and an invalid case. This simple habit catches many errors before a program becomes more complicated.
 
 ## Work with an LLM
 
-Use an approved tool and fictional or non-sensitive information. The prompt below is a starting point; revise it to match your own requirements.
+> Help me design test cases for this program: [paste code]. Do not change the code. Create a numbered list with the input or action, expected result, and reason for the test. Include a typical case, boundary case, invalid input, and empty input. Keep test names and results understandable when read linearly by a screen reader.
 
-> Help me design tests for this program: [paste code]. Do not change the code yet. Make a numbered list with input, expected result, and why the test matters. Include a typical case, a boundary case, and invalid input. Keep the cases readable in a screen reader and do not use a visual-only test.
-
-After the response, ask: What did the model assume? What can I verify? What should I change? Do not paste confidential information, credentials, API keys, or another person's data into an AI tool.
+Review the proposed tests. Add any that are missing and correct any expected results that do not match your requirements.
 
 ## Independent practice
 
-Run each test and record the actual result. When a result differs from the expected result, describe the difference in your own words. Ask the LLM to suggest possible causes only after you have captured the observed behavior.
+Run each test yourself. Record:
+
+- Test name.
+- Input or action.
+- Expected result.
+- Actual result.
+- Pass, issue, or blocked.
+- Notes about what you will investigate.
+
+If actual behavior differs from the expected result, describe the difference before asking the LLM for possible causes. Do not let the model invent test results.
 
 ## Access-tech review
 
-Run every test without a mouse and confirm error recovery is possible. Make prompts and results explicit text. Ensure output and test records reflow and errors are not communicated only by color or a brief visual flash.
+- **Keyboard:** run every test and recover from invalid input without a mouse. Confirm the user can edit the value and try again.
+- **Screen reader or braille:** make prompts, errors, and results explicit. Confirm that each test result can be located and understood without relying on color or position.
+- **Magnification:** ensure test output and records reflow. Check that errors are not shown only as red text, a color change, or a brief visual flash.
 
-For this lesson, record the device, operating system, browser or editor, screen reader or magnifier, and relevant settings used. Mark a check as **not tested** when you did not run it; do not report an assumption as a pass.
+## Save as evidence
 
-## Knowledge check
+Save your test list and the actual results. Keep one example where the program passed and one example where it did not behave as expected.
 
-1. What is one idea from this lesson that you can explain in your own words?
-2. What did you ask the LLM to do, and what did you decide for yourself?
-3. What evidence shows that the result worked—or what still needs testing?
+## Check your understanding
+
+1. What is the difference between expected and actual results?
+2. Why should a test include invalid input?
+3. What does “not tested” mean?
 
 ## Reflection
 
-What is one thing you understand better now, and what is one next step you can complete without asking the LLM to do all the work?
+Which test would you add first when someone asks you to trust a program you have never used?

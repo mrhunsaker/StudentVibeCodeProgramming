@@ -4,42 +4,65 @@
 
 ## Learning objectives
 
-- Describe a reproducible accessibility barrier.
-- Prioritize barriers by their effect on task completion.
-- Make and test one targeted improvement.
+- Describe an accessibility barrier in reproducible steps.
+- Prioritize a barrier by its effect on task completion and independence.
+- Identify the smallest part of a program that may be responsible.
+- Make one targeted improvement and retest the original task.
 
 ## Core idea
 
-Retrofitting means improving a program that already exists. Start by testing the whole task, recording the barrier, and fixing the smallest responsible part. Retest the original task after each change.
+Improving an existing program is sometimes called remediation or retrofitting. Start with a real task, not a quick visual inspection. Record what you expected, what actually happened, and which access technology you used. Then investigate the smallest part of the program that could be responsible.
 
-## Demonstration
+A useful issue report helps another person reproduce the problem without guessing.
 
-Suppose a form can be submitted with a mouse, but keyboard users cannot reach the submit action. Record the starting page, navigation steps, expected result, and actual result. Inspect the code for a non-semantic clickable element or missing keyboard behavior.
+## Demonstration: A button that cannot be reached
+
+Suppose a form contains an Add button. A mouse user can activate it, but a keyboard user cannot reach it with Tab. A useful report includes:
+
+- **Starting point:** the form is open.
+- **Steps:** use Tab to move through each control.
+- **Expected:** focus reaches the Add button and shows a visible indicator.
+- **Actual:** focus skips the Add button.
+- **Impact:** a keyboard user cannot submit the form.
+- **Environment:** browser, operating system, and relevant assistive technology.
+
+This report is more useful than saying “the button is broken.”
+
+> [!WARNING]
+> A fix for one access method can introduce a new problem for another. After each change, repeat the keyboard, screen-reader, and magnification tests—not only the test that originally failed.
 
 ## Work with an LLM
 
-Use an approved tool and fictional or non-sensitive information. The prompt below is a starting point; revise it to match your own requirements.
+> Act as an accessibility debugging partner. Here is the user task, expected behavior, actual behavior, access technology, environment, and relevant code: [paste only non-sensitive information]. Identify the likely source of the barrier. Explain how you reached that conclusion. Suggest the smallest fix, describe possible side effects, and provide separate keyboard, screen-reader, and magnification retests. Do not rewrite unrelated parts of the program.
 
-> Act as an accessibility debugging partner. Here is the task, expected behavior, actual behavior, access technology, and relevant code: [paste]. Identify the likely source of the barrier. Suggest the smallest fix, state what might be affected, and give separate keyboard, screen-reader, and magnification retests.
-
-After the response, ask: What did the model assume? What can I verify? What should I change? Do not paste confidential information, credentials, API keys, or another person's data into an AI tool.
+Ask the LLM to distinguish what it knows from what it is guessing. Review the proposed code before applying it.
 
 ## Independent practice
 
-Choose a small sample app. Conduct a keyboard test, a screen-reader review, and a magnification review. Write at least two issue reports. Fix one barrier and repeat the exact test steps to show whether the change worked.
+Choose a small sample app or form. Complete one task using:
+
+1. Keyboard only.
+2. A screen reader or braille display.
+3. Screen magnification.
+
+Write at least two issue reports. Select one barrier, make one targeted change, and repeat the same test steps. Record whether the issue was fixed, partly fixed, or still present.
 
 ## Access-tech review
 
-Reproduce and retest the barrier without a mouse. Confirm that control names, state, reading order, and feedback remain accurate after the fix. Check that the fix did not introduce clipping, tiny controls, or hidden focus. Record anything not tested.
+- **Keyboard:** reproduce and retest the original barrier without a mouse. Check focus order and activation.
+- **Screen reader or braille:** verify names, roles, states, reading order, instructions, and feedback after the change.
+- **Magnification:** verify the fix does not introduce clipping, tiny controls, overlapping labels, or hidden focus.
 
-For this lesson, record the device, operating system, browser or editor, screen reader or magnifier, and relevant settings used. Mark a check as **not tested** when you did not run it; do not report an assumption as a pass.
+## Save as evidence
 
-## Knowledge check
+Keep the original issue report, the code change or design change, and a retest report. Do not include private student information in public issue trackers.
 
-1. What is one idea from this lesson that you can explain in your own words?
-2. What did you ask the LLM to do, and what did you decide for yourself?
-3. What evidence shows that the result worked—or what still needs testing?
+## Check your understanding
+
+1. What details make an accessibility issue reproducible?
+2. Why should you make one small change at a time?
+3. What tests should be repeated after a fix?
 
 ## Reflection
 
-What is one thing you understand better now, and what is one next step you can complete without asking the LLM to do all the work?
+What evidence would convince you that an accessibility barrier was actually fixed?
