@@ -4,6 +4,9 @@
 
 Use fictional examples only.
 
+> [!NOTE]
+> Run the functional cases and the access-technology cases separately. Passing the Python unit tests does not mean the interactive terminal workflow has passed with a keyboard, screen reader, braille display, or magnifier.
+
 | Test ID | Action or input | Expected result |
 |---|---|---|
 | F-01 | Start the program when no data file exists | Program opens with an empty assignment list |
