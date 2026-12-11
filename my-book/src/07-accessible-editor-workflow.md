@@ -11,7 +11,7 @@
 
 ## Core idea
 
-A programming environment is more than the code editor. A complete workflow includes the place where code is written, the file system used to save it, the program or interpreter that runs it, and the place where output and errors appear.
+A programming environment is more than the code editor. A complete workflow includes the place where code is written, the file system used to save it, the interpreter that runs it, and the place where output and errors appear.
 
 Different editors and operating systems use different controls and shortcuts. Never assume a shortcut or menu is the same across environments.
 
@@ -41,14 +41,14 @@ Compare the instructions with the teacher's verified workflow. Correct anything 
 
 ## Independent practice
 
-Create a small program, save it, close the editor, reopen the same file, run it, and make one change. Then locate the output and explain which file you ran.
+Use the approved setup to create, save, close, reopen, and run your Lesson 4 or Lesson 5 program. Then continue with the [Programming Environment: Selection, Setup, and Accessibility Validation](environment-selection-and-setup.md) guide and the [Accessible Assignment Tracker](projects/assignment-tracker/README.md).
 
 Complete the workflow without relying on a classmate to operate the computer for you. A learning partner can explain a step, but you should perform the steps using your own access method.
 
 ## Access-tech review
 
 - **Keyboard:** test file creation, save dialogs, menus, editor navigation, run command, terminal/output area, and error recovery without a mouse.
-- **Screen reader or braille:** verify the current file name, editor focus, line numbers, code punctuation, output, and errors. Confirm you can return from output to the relevant code.
+- **Screen reader or braille:** verify the current file name, editor focus, line numbers, code punctuation, output, and errors. Confirm you can return from output to the source file.
 - **Magnification:** test zoom, cursor tracking, visible focus, contrast, and movement between editor and output. Confirm that controls do not disappear outside the magnified viewport.
 
 ## Save as evidence
