@@ -2,17 +2,9 @@
 
 ## Test record
 
-- Date:
-- Tester:
-- Operating system and version:
-- Browser and version:
-- Screen reader/braille display and version, if used:
-- Magnification settings, if used:
-- Keyboard-only test result:
-- Screen-reader/braille result:
-- Magnification/reflow result:
-- Barriers and reproducible steps:
-- Retest result:
+Use the editable [Accessibility Test Record (XLSX)](../../downloads/accessibility-test-record.xlsx) to record the browser, operating system, screen reader/braille display, magnification settings, task, expected result, actual result, and any barrier or workaround. Add one row for each tested task and configuration.
+
+Use **Pass**, **Issue**, **Blocked**, or **Not tested** as plain text. Do not mark a test as passed because source code appears correct.
 
 Mark each case **Pass**, **Fail**, **Blocked**, or **Not tested**. Do not mark an assistive-technology test as passed because the source code appears correct.
 
