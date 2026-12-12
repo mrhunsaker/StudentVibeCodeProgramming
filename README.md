@@ -12,6 +12,10 @@ The mdBook source is in [my-book/src](my-book/src/). Navigation is in [SUMMARY.m
 
 The core course contains 18 lessons across six parts. An optional extension adds two deeper Python lessons and an accessible browser-based reading log form project.
 
+## Student downloads
+
+Download editable student worksheets and test records from the [Student Download Center](my-book/src/student-downloads.md). It includes an all-files ZIP and links to the individual DOCX/XLSX files.
+
 ## Start with the practical materials
 
 - [Programming Environment: Selection, Setup, and Accessibility Validation](my-book/src/environment-selection-and-setup.md)

@@ -130,24 +130,9 @@ The phrase **not yet tested** is deliberate. Do not change it to “pass” base
 
 ## Environment test record
 
-Copy this record for every configuration tested:
+Use the editable [Accessibility Test Record (XLSX)](downloads/accessibility-test-record.xlsx) for each device, operating system, editor, runtime, browser/terminal, and access-technology configuration tested. Enter one row per task and configuration. Record the actual versions and settings, the expected and actual result, and any barrier or workaround.
 
-- **Tester and date:**
-- **Device and operating system/version:**
-- **VS Code version:**
-- **Python version and installation source:**
-- **Python extension version:**
-- **Screen reader, braille display, or magnifier and version:**
-- **Browser or terminal, if applicable:**
-- **Settings used:**
-- **Task tested:** create / open / edit / save / run / read output / debug / rerun
-- **Keyboard-only result:**
-- **Screen-reader or braille result:**
-- **Magnification result:**
-- **Barriers and reproducible steps:**
-- **Workaround or equivalent route:**
-- **Overall status:** pass / issue / blocked / not tested
-- **Retest date and result:**
+Use **Pass**, **Issue**, **Blocked**, or **Not tested** as plain text. A result applies only to the exact configuration and task recorded. Do not infer a pass from vendor documentation or another student's setup.
 
 ## If the candidate environment is not accessible
 

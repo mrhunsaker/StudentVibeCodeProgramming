@@ -24,63 +24,7 @@ A blocked access test should trigger support and an alternative path, not an aut
 
 ## Student portfolio record
 
-Copy this template for each project or major milestone.
+Use the editable [Student Project Workbook (DOCX)](downloads/student-project-workbook.docx) to record project identity, requirements, programming evidence, LLM collaboration, test evidence, accessibility results, and reflection. Save a separate working copy for each project or major milestone.
 
-### Project identity
+Do not use this Markdown page as a response sheet. Do not include private conversations, credentials, or personal data in the workbook.
 
-- Project name:
-- Date or course unit:
-- Student-selected problem:
-- Intended user:
-- One-sentence description:
-
-### Requirements and design
-
-- Essential user task:
-- Functional requirements:
-- Keyboard requirements:
-- Screen-reader/braille requirements:
-- Magnification requirements:
-- Privacy boundaries:
-- Important design decision and reason:
-
-### Programming evidence
-
-- Language and tools:
-- Files changed:
-- Concepts used:
-- One code section I can explain:
-- One change I made and why:
-
-### LLM collaboration record
-
-- Prompt or question I asked:
-- Important suggestion received:
-- What I accepted, changed, or rejected:
-- How I checked the suggestion:
-
-Do not include private conversations, credentials, or personal data.
-
-### Test evidence
-
-| Test | Expected result | Actual result | Status |
-|---|---|---|---|
-| Functional test | | | |
-| Invalid/boundary test | | | |
-| Keyboard test | | | |
-| Screen-reader/braille test | | | |
-| Magnification test | | | |
-
-- Exact device/software/access-technology setup:
-- Date tested:
-- Barriers found:
-- Workaround or equivalent route:
-- Retest result:
-
-### Reflection
-
-- What works:
-- What I understand now:
-- What remains untested:
-- One improvement I would make next:
-- What I would explain to another programmer:

@@ -2,6 +2,7 @@
 
 [Welcome and How to Use This Course](getting-started.md)
 [Course Overview and Learning Goals](summary.md)
+[Student Download Center](student-downloads.md)
 
 # Part 1 — From an idea to a working solution
 
