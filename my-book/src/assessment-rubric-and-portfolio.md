@@ -1,5 +1,7 @@
 # Project Assessment Rubric and Student Portfolio
 
+> [!NOTE]
+> Student fill-in sheets are editable DOCX/XLSX files. Open the [Student Download Center](student-downloads.md) to download the workbook and test record; use those files for written responses rather than this Markdown page.
 ## Purpose
 
 Use this rubric to assess problem solving, programming understanding, testing, accessibility evaluation, and responsible LLM collaboration. Adapt point values and scaffolding to the student's grade level and instructional goals.

@@ -1,5 +1,7 @@
 # Continuous Project: Accessible Assignment Tracker
 
+> [!NOTE]
+> Student fill-in sheets are editable DOCX/XLSX files. Open the [Student Download Center](../../student-downloads.md) to download the workbook and test record; use those files for written responses rather than this Markdown page.
 ## Project purpose
 
 In this project, you build a small program that helps a student keep track of assignments. The project grows with the course: you start by explaining the problem, then create a small Python program, add input and data, organize the code, test it, debug it, and review its accessibility.

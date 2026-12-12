@@ -1,5 +1,7 @@
 # Teacher Implementation Guide
 
+> [!NOTE]
+> Student fill-in sheets are editable DOCX/XLSX files. Open the [Student Download Center](student-downloads.md) to download the workbook and test record; use those files for written responses rather than this Markdown page.
 ## Purpose and scope
 
 This guide supports grades 6–12 educators teaching programming with LLM assistance to students who are blind or have low vision, alongside sighted peers. It provides a teaching sequence, access expectations, assessment guidance, and implementation cautions.

@@ -1,5 +1,7 @@
 # Project: Accessible Reading Log Form
 
+> [!NOTE]
+> Student fill-in sheets are editable DOCX/XLSX files. Open the [Student Download Center](../../student-downloads.md) to download the workbook and test record; use those files for written responses rather than this Markdown page.
 ## Project purpose
 
 Build a small browser-based form for recording a fictional reading session. The project applies Python-course habits—requirements, small changes, validation, and testing—to a web interface.
