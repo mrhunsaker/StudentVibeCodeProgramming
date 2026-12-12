@@ -1,6 +1,6 @@
 # Lesson 15: Write accessibility requirements before coding
 
-*Part 4 — Build accessibility in from the start*
+*Part 4 — Fix barriers and design accessibility-first*
 
 ## Learning objectives
 

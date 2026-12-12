@@ -4,6 +4,9 @@
 
 A student should not lose access to a learning objective because a particular editor, AI tool, website, or coding environment is inaccessible. The teacher should preserve the intended learning while providing an equivalent route.
 
+> [!IMPORTANT]
+> Do not make a student troubleshoot an inaccessible third-party product as the price of participating. Stop at the blocked step, provide an equivalent route, and report the barrier through the approved school or provider channel.
+
 ## First response to a barrier
 
 1. Stop at the blocked step; do not ask the student to abandon an established access method.

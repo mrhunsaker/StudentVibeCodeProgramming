@@ -28,7 +28,7 @@
 - [Lesson 12: Design for Screen Readers and Meaningful Structure](12-screen-reader-structure.md)
 - [Lesson 13: Design for Screen Magnification and Low Vision](13-screen-magnification.md)
 
-# Part 4 — Fix accessibility in an existing program
+# Part 4 — Fix barriers and design accessibility-first
 
 - [Lesson 14: Find and Fix Barriers in a Working Program](14-fix-an-existing-program.md)
 - [Lesson 15: Write Accessibility Requirements Before Coding](15-design-accessibility-first.md)

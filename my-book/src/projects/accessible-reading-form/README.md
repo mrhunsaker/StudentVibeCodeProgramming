@@ -22,8 +22,8 @@ You will:
 
 1. Identify a user task and write requirements before coding.
 2. Use semantic HTML elements and explicitly associated labels.
-3. Use native input types and browser validation where appropriate.
-4. provide a clear error message and an announced result status.
+3. Use native input types and browser validation concepts where appropriate.
+4. Provide a clear error message and an announced result status.
 5. Operate the form using keyboard only.
 6. Test the form with a screen reader or braille display and with magnification.
 7. Explain the limits of automated checks and document actual test results.
@@ -38,7 +38,7 @@ If the browser blocks local-file scripts in your school configuration, ask the t
 
 The page has one main heading, a form with three labeled fields, a submit button, a status message, and a heading introducing the list of submitted sessions. After a valid submission, the form adds a text entry to the list and clears the fields. Invalid input produces a message and moves focus to the first invalid field.
 
-The project uses native HTML controls rather than custom widgets. The status region uses `role="status"` so assistive technology can be notified of a successful addition. The error message is connected to the title field with `aria-describedby` and the field is marked invalid only while its error is active.
+The project uses native HTML controls rather than custom widgets. The status region uses `role="status"` so assistive technology can be notified of a successful addition. Each validated field has an associated error-message element through `aria-describedby`; the field is marked invalid only while its error is active.
 
 ## Milestones
 

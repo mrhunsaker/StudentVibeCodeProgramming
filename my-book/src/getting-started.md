@@ -29,13 +29,16 @@ You do not need to see a picture, diagram, color, or animation to complete a req
 
 ## How lessons work
 
-Every lesson follows the same structure: learning objectives, core idea, demonstration, an LLM collaboration prompt, independent practice, an access-technology review, a knowledge check, and reflection.
+Every lesson follows the same structure: learning objectives, core idea, demonstration, an LLM collaboration prompt, independent practice, an access-technology review, a knowledge check, and reflection. Some lessons also include an evidence-saving step or an optional extension activity.
 
 Use your established screen reader, braille display, keyboard, magnifier, high-contrast settings, or other approved access methods. Do not change a student's access setup just to make an activity easier for the teacher.
 
 ## Tools, accounts, and privacy
 
 Use only tools approved by your school and family and permitted for your age. Do not create an account or enter personal information simply because a lesson mentions an AI tool. Use fictional information. Never paste passwords, access tokens, API keys, private student records, accommodation documents, or another person's personal data into an AI system.
+
+> [!IMPORTANT]
+> An LLM response is not automatically correct, safe, or accessible. Review generated code, run tests yourself, and record what you actually tested. Do not share private information to get help with an example.
 
 The course examples use Python, but the teacher may select another programming environment when it has been checked for the required access workflows. A tool that generates readable code is not automatically an accessible editor or runtime.
 

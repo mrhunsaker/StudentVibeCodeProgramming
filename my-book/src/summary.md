@@ -16,7 +16,7 @@ Students begin with everyday-language prompts. They learn that LLM output must b
 
 ## Course outcomes
 
-By the end of the course, students can:
+By the end of the core course, students can:
 
 - Translate an everyday problem into requirements and a small implementation plan.
 - Ask an LLM for targeted explanations, examples, code changes, tests, debugging help, refactoring, and documentation.
@@ -27,9 +27,12 @@ By the end of the course, students can:
 - Plan and build a modest program with accessibility acceptance criteria from the beginning.
 - Explain what they contributed, what the LLM contributed, and what remains untested.
 
-## Six parts and 18 lessons
+## Six parts and 18 core lessons
 
-The sequence moves from problem solving and plain-language prompting, through Python fundamentals, testing and debugging, accessibility foundations, remediation, technical prompting, AI pair-programming, and an independent capstone. Teachers may adjust pacing and complexity while keeping access requirements and learning objectives intact.
+The core sequence moves from problem solving and plain-language prompting, through Python fundamentals, testing and debugging, accessibility foundations, remediation, technical prompting, AI pair-programming, and an independent capstone. Teachers may adjust pacing and complexity while keeping access requirements and learning objectives intact.
+
+> [!NOTE]
+> Lessons 19 and 20 and the Accessible Reading Log Form are optional extension materials. They deepen Python and introduce a small browser-based project; they are not prerequisites for completing the 18-lesson core course.
 
 ## Essential message
 

@@ -38,7 +38,8 @@ def read_positive_number(raw_value):
 
 The `try` block contains only the conversion that may raise `ValueError`. The program returns `None` when the text is not an integer or the value is not positive. A calling function can then display a helpful message.
 
-Avoid a broad `except:` that silently catches every problem. It can hide programming defects and make debugging difficult.
+> [!WARNING]
+> Avoid a broad `except:` or `except Exception:` that silently catches every problem. It can hide programming defects and make debugging difficult. Catch the specific exception you expect, and provide a clear response or let unexpected errors remain visible during development.
 
 ## Demonstration: Keep functions focused
 
@@ -86,6 +87,9 @@ python -m unittest discover -s tests -v
 
 A passing test means that the tested example behaved as expected. It does not prove that every possible input works or that the interface is accessible.
 
+> [!NOTE]
+> A unit test checks a defined piece of behavior under the conditions in that test. It does not replace testing the whole user task, keyboard operation, screen-reader/braille behavior, or magnification.
+
 ## Organize code into a module
 
 When a program grows, move a group of related functions into a module. Import only what the program needs. Keep the main program responsible for coordinating the user task, and keep reusable logic in focused functions.
@@ -111,6 +115,10 @@ Do not split a tiny program into many files just to appear advanced. Organizatio
 - **Screen reader/braille:** confirm that exception type, file name, line number, and test failure are discoverable. Read punctuation and indentation in the test file.
 - **Magnification:** keep failure messages and the relevant source line trackable; avoid relying on side-by-side panes if they force excessive panning.
 - **Equivalent access:** if an IDE test explorer is difficult to use, run the documented text command in the terminal.
+
+## Save as evidence
+
+Save the function, its tests, the command you ran, the actual test output, and a short explanation of one defect or edge case. Mark any test you did not run as **not tested**.
 
 ## Knowledge check
 
